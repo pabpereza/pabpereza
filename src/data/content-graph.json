@@ -1992,6 +1992,17 @@
       "connected": true
     },
     {
+      "id": "/blog/cadena_de_suministro_de_software_php2shell",
+      "title": "La cadena de suministro de software es más frágil de lo que crees, caso PHP2Shell",
+      "type": "content",
+      "category": "blog",
+      "description": "Seguimos el parche de PHP2Shell desde php-src hasta tu contenedor, vemos las tres formas en las que se rompe una cadena de suministro de software y cómo saber qué tienes con Syft y Grype.",
+      "url": "/blog/cadena_de_suministro_de_software_php2shell",
+      "slug": "cadena_de_suministro_de_software_php2shell",
+      "val": 10,
+      "connected": true
+    },
+    {
       "id": "/blog/entrar_en_it_2026",
       "title": "Cómo entrar en IT en 2026 - realidad, retos y oportunidades",
       "type": "content",
@@ -4005,6 +4016,26 @@
     {
       "source": "/blog/aws_emulator_probar_aws_en_local_gratis",
       "target": "/blog/localstack_terraform_mas_dudas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/blog/cadena_de_suministro_de_software_php2shell",
+      "target": "/blog/resumen_vulnerabilidades_octubre_2026",
+      "type": "internal_link"
+    },
+    {
+      "source": "/blog/cadena_de_suministro_de_software_php2shell",
+      "target": "/docs/cursos/devsecops/sbom_y_firma_de_imagenes_inventario_con_syft_y_firma_con_cosign",
+      "type": "internal_link"
+    },
+    {
+      "source": "/blog/cadena_de_suministro_de_software_php2shell",
+      "target": "/docs/cursos/devsecops/analisis_de_dependencias_vulnerables_sca_con_trivy_dependabot_y_renovate",
+      "type": "internal_link"
+    },
+    {
+      "source": "/blog/cadena_de_suministro_de_software_php2shell",
+      "target": "/docs/cursos/devsecops/escanear_imagenes_de_contenedor_con_trivy_cves_severidades_y_gates",
       "type": "internal_link"
     },
     {

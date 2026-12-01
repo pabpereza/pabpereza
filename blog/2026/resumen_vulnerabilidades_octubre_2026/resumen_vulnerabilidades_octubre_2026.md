@@ -49,8 +49,7 @@ La historia tiene de todo:
 
 Y lo más llamativo: PHP no solo está en tus servidores web. Se ha explotado en **firewalls de Palo Alto** encadenado con un fallo del kernel para conseguir root, y Cisco, Citrix, F5, Fortinet y Siemens han tenido que parchear sus appliances (en estos, sin explotación confirmada). Ese eslabón que ni sabías que tenías.
 
-<!-- TODO: enlace al vídeo largo cuando se publique (slug provisional cadena-de-suministro-software-php2shell) -->
-> 🎥 Por qué un parche que sale el 21 de octubre no llega a todos a la vez, y quién mantiene cada eslabón entre php-src y tu contenedor, lo veremos a fondo en el próximo vídeo del canal sobre la cadena de suministro de software.
+> 🎥 Por qué un parche que sale el 21 de octubre no llega a todos a la vez, y quién mantiene cada eslabón entre php-src y tu contenedor, lo tienes en el artículo y vídeo sobre [la cadena de suministro de software](/blog/cadena_de_suministro_de_software_php2shell).
 
 **Qué hacer:** comprueba la versión de PHP de todo lo que tengas (`php -v`, pero también la imagen base de tus contenedores) y actualiza. Si estás en PHP 8.1 o anterior, no hay parche oficial: toca migrar. Y revisa los avisos de los fabricantes de tus appliances.
 

@@ -9,7 +9,7 @@ date: 2026-10-04
 draft: true
 ---
 
-Si te digo que el primer "contenedor" se creó en **1979**, ¿me crees? Docker llegó en 2013 y parece que lo inventó todo, pero la realidad es más parecida a IKEA: no inventó la madera ni los tornillos, inventó el paquete plano con instrucciones. Hoy toca curiosidad de la semana: el viaje de más de 30 años que hay debajo de cada `docker run`.
+Si te digo que el primer "contenedor" se creó en **1979**, ¿a que no me crees? Docker llegó en 2013 y parece que lo inventó todo, pero la realidad es más parecida a IKEA: no inventó la madera ni los tornillos, pero popularizó que te puedas montar un mueble en casa con unas instrucciones relativamente simples. Hoy toca curiosidad de la semana: el viaje de más de 30 años que hay debajo de cada `docker run`.
 
 <!-- truncate -->
 
@@ -64,7 +64,7 @@ hostname contenedor-casero   # y no cambia el hostname del host
 
 Con eso tienes ficheros, procesos y hostname aislados. Te faltarían la red, los límites de recursos con cgroups, las capas de la imagen... y ahí es donde agradeces que alguien lo empaquetara en un solo comando.
 
-## Por qué te interesa saber esto
+## ¿Pa´ que quiero saber eso? jaja saludos
 
 No es solo una batallita de abuelo cebolleta. Entender lo que hay debajo explica cosas que en el día a día parecen magia:
 

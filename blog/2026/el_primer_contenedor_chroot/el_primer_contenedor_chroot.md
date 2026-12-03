@@ -5,8 +5,7 @@ description: Docker no inventó los contenedores. De chroot en 1979 a cgroups y 
 tags: [docker, contenedores, linux, curiosidades]
 keywords: [historia de los contenedores, chroot, freebsd jails, cgroups, namespaces linux, lxc, origen de docker, contenedor casero, unshare]
 authors: pabpereza
-date: 2026-10-04
-draft: true
+date: 2026-12-03
 ---
 
 Si te digo que el primer "contenedor" se creó en **1979**, ¿a que no me crees? Docker llegó en 2013 y parece que lo inventó todo, pero la realidad es más parecida a IKEA: no inventó la madera ni los tornillos, pero popularizó que te puedas montar un mueble en casa con unas instrucciones relativamente simples. Hoy toca curiosidad de la semana: el viaje de más de 30 años que hay debajo de cada `docker run`.

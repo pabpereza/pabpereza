@@ -85,9 +85,9 @@ Los proyectos de video del canal (research, guiones, miniaturas, assets, SEO, po
 
 ### Publicación en RRSS (Postiz)
 
-Todo sale por el **MCP de Postiz** (siempre como borrador para que Pablo publique o programe desde su UI), con el comando `/publicar <tipo>`. Detalle completo en `.claude/commands/publicar.md`.
+Todo sale por el **MCP de Postiz** (con el texto aprobado y la hora decidida en el chat, se programa directamente; borrador solo si Pablo lo pide), con el comando `/publicar <tipo>`. Detalle completo en `.claude/commands/publicar.md`.
 
-> **Provisional (2026-10-04)**: Instagram, Threads y TikTok aún no están operativos en Postiz, así que salen por el **MCP de Buffer** (también como borrador). El resto (X, LinkedIn, YouTube Shorts, Telegram) sigue en Postiz. Cuando Postiz tenga los tres listos, se elimina esta nota y la sección de Buffer de `publicar.md`.
+> **Provisional (2026-10-04)**: Instagram, Threads y TikTok aún no están operativos en Postiz, así que salen por el **MCP de Buffer** (también programados). El resto (X, LinkedIn, YouTube Shorts, Telegram) sigue en Postiz. Cuando Postiz tenga los tres listos, se elimina esta nota y la sección de Buffer de `publicar.md`.
 
 | Tipo | Destinos |
 |------|----------|

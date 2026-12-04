@@ -56,6 +56,7 @@ Mi nombre es Pablo Pérez-Aradros, soy un entusiasta de la ciberseguridad especi
 </p>
 
 ## Últimas entradas del blog
+- [El primer contenedor es de 1979, la historia que Docker no te cuenta](https://pabpereza.dev/blog/el_primer_contenedor_es_de_1979_chroot)
 - [La cadena de suministro de software es más frágil de lo que crees, caso PHP2Shell](https://pabpereza.dev/blog/cadena_de_suministro_de_software_php2shell)
 - [AWS Emulator, el emulador oficial para probar AWS en local gratis y sin cuenta](https://pabpereza.dev/blog/aws_emulator_probar_aws_en_local_gratis)
 - [Octubre negro para la seguridad, resumen de vulnerabilidades de octubre de 2026](https://pabpereza.dev/blog/resumen_vulnerabilidades_octubre_2026)
@@ -65,7 +66,6 @@ Mi nombre es Pablo Pérez-Aradros, soy un entusiasta de la ciberseguridad especi
 - [ZimaBoard 2: Análisis a fondo y Guía de Despliegue (Tu homelab en serio)](https://pabpereza.dev/blog/2026/zimaboard2_nas_casero/zimaborad2_nas_casero)
 - [Instala tu propio asistente IA en 10 minutos con OpenClaw](https://pabpereza.dev/blog/openclaw-instalacion-primeros-pasos)
 - [Cómo entrar en IT en 2026 - realidad, retos y oportunidades](https://pabpereza.dev/blog/entrar_en_it_2026)
-- [Windows en Docker: Cómo ejecutar Windows 11 dentro de un contenedor](https://pabpereza.dev/blog/windows-en-docker-kvm)
 
 
 ---

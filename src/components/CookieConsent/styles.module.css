@@ -41,7 +41,7 @@
   padding: 0.5rem 1rem;
   font: inherit;
   font-weight: 600;
-  /* Texto oscuro sobre el verde neón del modo oscuro, blanco en el claro */
+  /* Texto blanco sobre el azul primario, en claro y en oscuro */
   color: var(--ppz-on-primary, #fff);
   cursor: pointer;
   background: var(--ifm-color-primary);

@@ -66,8 +66,8 @@ export default function ContentGraph({preview = false}) {
   const {colorMode} = useColorMode();
   const dark = colorMode === 'dark';
   const colors = dark
-    ? {text: '#e8eeea', link: 'rgba(255,255,255,0.10)', linkDim: 'rgba(255,255,255,0.025)', linkOn: 'rgba(0,255,135,0.7)', accent: '#00ff87', halo: '#0a0a0a'}
-    : {text: '#1c1e21', link: 'rgba(0,0,0,0.12)', linkDim: 'rgba(0,0,0,0.03)', linkOn: 'rgba(0,122,69,0.75)', accent: '#007a45', halo: '#ffffff'};
+    ? {text: '#e8ebf0', link: 'rgba(255,255,255,0.10)', linkDim: 'rgba(255,255,255,0.025)', linkOn: 'rgba(55,125,246,0.7)', accent: '#377df6', halo: '#0a0a0a'}
+    : {text: '#1c1e21', link: 'rgba(0,0,0,0.12)', linkDim: 'rgba(0,0,0,0.03)', linkOn: 'rgba(36,86,173,0.75)', accent: '#2456ad', halo: '#ffffff'};
 
   const [size, setSize] = useState({width: 0, height: 0});
   const [hover, setHover] = useState(null);

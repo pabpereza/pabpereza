@@ -44,33 +44,35 @@
 
 /* ---------- Paleta ---------- */
 
-/* Modo claro: el verde de marca oscurecido para que se lea sobre blanco. Los
-   enlaces de texto van un punto más oscuros que los botones para llegar a 4,5:1 */
+/* Paleta azul (2026-12-09): base #377DF6 con su armonía (ámbar #EEAE3F,
+   celeste #A6BCE2, arena #DFCBAA, marino #2456AD), la misma que las
+   animaciones del canal. Sustituye al verde neón del rediseño de noviembre.
+
+   Modo claro: el azul de base no llega a 4,5:1 sobre blanco, así que aquí
+   manda el marino #2456AD (7:1), también en enlaces y estados activos */
 :root {
-  --ifm-color-primary: #00935a;
-  --ifm-color-primary-dark: #008451;
-  --ifm-color-primary-darker: #007d4d;
-  --ifm-color-primary-darkest: #00673f;
-  --ifm-color-primary-light: #00a263;
-  --ifm-color-primary-lighter: #00a967;
-  --ifm-color-primary-lightest: #00bf75;
-  --ifm-link-color: #007a45;
-  --ifm-link-hover-color: #00673f;
+  --ifm-color-primary: #2456ad;
+  --ifm-color-primary-dark: #204d9c;
+  --ifm-color-primary-darker: #1f4993;
+  --ifm-color-primary-darkest: #193c79;
+  --ifm-color-primary-light: #285fbe;
+  --ifm-color-primary-lighter: #2a63c7;
+  --ifm-color-primary-lightest: #3070dc;
+  --ifm-link-color: #2456ad;
+  --ifm-link-hover-color: #193c79;
   --ifm-code-font-size: 95%;
   --ifm-navbar-shadow: none;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 
-  --ppz-surface: #f0f7f3;
-  --ppz-border: rgba(0, 60, 30, 0.14);
-  --ppz-muted: #56605b;
-  --ppz-glow: rgba(0, 200, 110, 0.38);
-  --ppz-accent: #007a45;
+  --ppz-surface: #f1f5fc;
+  --ppz-border: rgba(20, 40, 90, 0.14);
+  --ppz-muted: #565d6b;
+  --ppz-glow: rgba(55, 125, 246, 0.32);
+  --ppz-accent: #2456ad;
   --ppz-on-primary: #ffffff;
 
   /* Accesibilidad: los estados activos (página actual en el menú, laterales,
-     migas de pan...) usan por defecto el verde primario, que en claro se
-     queda en 3,5-3,9:1 sobre blanco. Con el acento llegan a 5,5:1. En oscuro
-     el acento es el mismo neón de siempre */
+     migas de pan...) usan el acento, que en claro es el marino */
   --ifm-navbar-link-hover-color: var(--ppz-accent);
   --ifm-menu-color-active: var(--ppz-accent);
   --ifm-breadcrumb-color-active: var(--ppz-accent);
@@ -78,30 +80,30 @@
   --ifm-tabs-color-active: var(--ppz-accent);
 }
 
-/* Modo oscuro: negro y verde neón, los mismos que las animaciones del canal */
+/* Modo oscuro: negro y azul #377DF6, los mismos que las animaciones del canal */
 [data-theme='dark'] {
-  --ifm-color-primary: #00ff87;
-  --ifm-color-primary-dark: #00e679;
-  --ifm-color-primary-darker: #00d972;
-  --ifm-color-primary-darkest: #00b35e;
-  --ifm-color-primary-light: #1aff93;
-  --ifm-color-primary-lighter: #26ff99;
-  --ifm-color-primary-lightest: #4dffab;
-  /* El neón se reserva para botones, titulares y hovers; los enlaces de
-     lectura van en un verde más suave para no cansar en páginas largas */
-  --ifm-link-color: #4ade9a;
-  --ifm-link-hover-color: #00ff87;
+  --ifm-color-primary: #377df6;
+  --ifm-color-primary-dark: #1f6df5;
+  --ifm-color-primary-darker: #1366f4;
+  --ifm-color-primary-darkest: #0a55d6;
+  --ifm-color-primary-light: #4f8df7;
+  --ifm-color-primary-lighter: #5b94f8;
+  --ifm-color-primary-lightest: #7fabf9;
+  /* El azul de base se reserva para botones, titulares y hovers; los enlaces
+     de lectura van en celeste, que se lee mejor en tamaño de texto */
+  --ifm-link-color: #a6bce2;
+  --ifm-link-hover-color: #377df6;
   --ifm-background-color: #0a0a0a;
-  --ifm-background-surface-color: #111312;
+  --ifm-background-surface-color: #111318;
   --ifm-navbar-background-color: #0a0a0a;
   --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.08);
 
-  --ppz-surface: #121514;
+  --ppz-surface: #12141a;
   --ppz-border: rgba(255, 255, 255, 0.1);
-  --ppz-muted: #a3aca7;
-  --ppz-glow: rgba(0, 255, 135, 0.2);
-  --ppz-accent: #00ff87;
-  --ppz-on-primary: #0a0a0a;
+  --ppz-muted: #a7adb8;
+  --ppz-glow: rgba(55, 125, 246, 0.22);
+  --ppz-accent: #377df6;
+  --ppz-on-primary: #ffffff;
 }
 
 .button--primary,
@@ -167,9 +169,9 @@
 :root {
   --ppz-glass-bg: rgba(255, 255, 255, 0.72);
   --ppz-glass-edge: rgba(255, 255, 255, 0.7);
-  --ppz-glass-line: rgba(0, 40, 20, 0.1);
+  --ppz-glass-line: rgba(15, 30, 70, 0.1);
   --ppz-glass-shine: rgba(255, 255, 255, 0.55);
-  --ppz-glass-shadow: 0 10px 30px -10px rgba(0, 30, 15, 0.18), 0 2px 6px rgba(0, 30, 15, 0.06);
+  --ppz-glass-shadow: 0 10px 30px -10px rgba(15, 30, 70, 0.18), 0 2px 6px rgba(15, 30, 70, 0.06);
   --ppz-glass-filter: blur(18px) saturate(180%);
   /* Cristal más transparente para los laterales de cursos y blog: detrás
      solo tienen el fondo y su luz, así que pueden dejarla ver más sin que el
@@ -203,8 +205,8 @@
   }
 
   [data-theme='dark'] {
-    --ppz-glass-bg: #121514;
-    --ppz-glass-bg-soft: #121514;
+    --ppz-glass-bg: #12141a;
+    --ppz-glass-bg-soft: #12141a;
   }
 }
 
@@ -436,7 +438,7 @@ a[href*='/blog/tags/'][class*='tag_']:hover {
    el mismo ancho que el menú (el mismo margen lateral, --ppz-nav-gutter) y
    esquinas muy redondeadas. Mismo cristal que la píldora (mismas variables,
    así que también la misma transparencia): deja ver desenfocada la luz
-   verde del fondo */
+   azul del fondo */
 .footer {
   --ppz-footer-gutter: 0.75rem;
   margin: 3rem var(--ppz-footer-gutter) var(--ppz-footer-gutter);
@@ -528,7 +530,7 @@ header {
 /* ---------- Piezas de las páginas propias (home, comunidad, sobre mí) ---------- */
 
 /* Primer bloque de las páginas propias: se mete por debajo del navbar para
-   que el halo verde se vea a través de su transparencia */
+   que el halo azul se vea a través de su transparencia */
 .ppz-glow {
   position: relative;
   overflow: hidden;
@@ -928,7 +930,7 @@ html[data-toc-hidden].plugin-docs .col:has(+ .col > .ppz-toc-column) {
   overflow-x: clip;
 }
 
-/* El mismo halo verde de las cabeceras propias (.ppz-glow) arriba del resto
+/* El mismo halo azul de las cabeceras propias (.ppz-glow) arriba del resto
    de páginas: blog, cursos y demás. Sube por debajo del menú para verse a
    través de la píldora, y va detrás del contenido. `clip` en horizontal no
    recorta lo que sobresale en vertical */
@@ -1021,7 +1023,7 @@ html[data-toc-hidden].plugin-docs .col:has(+ .col > .ppz-toc-column) {
 }
 
 /* ---------- Luz de fondo que sigue al scroll ----------
-   Capa fija detrás de toda la web con un foco verde muy suave que cruza la
+   Capa fija detrás de toda la web con un foco azul muy suave que cruza la
    ventana en diagonal según el avance del scroll: sale cerca de una esquina
    de arriba (izquierda o derecha, al azar en cada página) y baja a la del
    lado contrario; en páginas largas, en zigzag. La posición (--ppz-lx,
@@ -1049,11 +1051,11 @@ body::before {
    solo el anillo de 1px. Sin JavaScript extra: usa la misma posición de la luz
    (--ppz-lx / --ppz-ly) */
 :root {
-  --ppz-glare: rgba(0, 170, 95, 0.9);
+  --ppz-glare: rgba(36, 86, 173, 0.9);
 }
 
 [data-theme='dark'] {
-  --ppz-glare: rgba(0, 255, 135, 0.85);
+  --ppz-glare: rgba(55, 125, 246, 0.85);
 }
 
 .ppz-card,
@@ -1312,7 +1314,7 @@ body::before {
    El buscador (docusaurus-lunr-search) solo funciona con el build de
    producción. Su panel de resultados pasa a ser una tarjeta de cristal como
    el desplegable de Cursos: sin la flecha, con las filas transparentes, la
-   fila activa teñida de verde y el texto encontrado subrayado en verde. El
+   fila activa teñida de azul y el texto encontrado subrayado en azul. El
    plugin fija colores con !important en modo oscuro y su CSS carga después del
    nuestro, de ahí los !important y el prefijo html[data-theme] body */
 html[data-theme] body .algolia-autocomplete .ds-dropdown-menu {
@@ -1381,7 +1383,7 @@ html[data-theme] body .algolia-autocomplete .algolia-docsearch-suggestion--text 
 
 /* ---------- Accesibilidad ---------- */
 
-/* Entrada activa del menú del blog: el tema la fuerza al verde primario con
+/* Entrada activa del menú del blog: el tema la fuerza al azul primario con
    !important dentro de una capa CSS. Entre reglas !important ganan las capas
    declaradas antes, así que va en la primera de Docusaurus (como el ancho
    del artículo de los cursos) */
@@ -1400,7 +1402,7 @@ html[data-theme] body .algolia-autocomplete .algolia-docsearch-suggestion--text 
   text-underline-offset: 0.2em;
 }
 
-/* Anillo de foco propio para el teclado: verde y separado del borde, para
+/* Anillo de foco propio para el teclado: azul y separado del borde, para
    que se vea igual sobre el cristal, las tarjetas y el fondo */
 :focus-visible {
   outline: 2px solid var(--ppz-accent);
@@ -1592,7 +1594,7 @@ html[data-theme] body .algolia-autocomplete .algolia-docsearch-suggestion--text 
   }
 
   .ppz-nav-shadow-shape {
-    fill: rgba(0, 30, 15, 0.22);
+    fill: rgba(15, 30, 70, 0.22);
   }
 
   [data-theme='dark'] .ppz-nav-shadow-shape {

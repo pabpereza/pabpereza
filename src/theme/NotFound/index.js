@@ -8,16 +8,16 @@ const MAILTO_BASE = 'mailto:pabloperezaradros@gmail.com?subject=Error%20404';
 
 const pageStyles = `
 .notfound-root{
-  /* Paleta del sitio: negro y verde neón (el sable morado del easter egg se queda) */
+  /* Paleta del sitio: negro y azul #377DF6 (el sable morado del easter egg se queda) */
   --bg:#0a0a0a;
-  --fg:#e8eeea;
-  --muted:#a3aca7;
-  --accent:#00ff87;
+  --fg:#e8ebf0;
+  --muted:#a7adb8;
+  --accent:#377df6;
   --accent2:#b993ff;
   --danger:#ff6b6b;
-  --card:#121514cc;
-  --grid:rgba(0,255,135,.12);
-  --glow:#00ff87;
+  --card:#12141acc;
+  --grid:rgba(55,125,246,.12);
+  --glow:#377df6;
   --scene-url:none;
   min-height:100vh;
   width:100%;
@@ -25,7 +25,7 @@ const pageStyles = `
   padding:0;
   font-family: var(--ifm-font-family-base);
   color:var(--fg);
-  background: radial-gradient(1200px 600px at 50% -20%, rgba(0,255,135,.22) 0%, #0a0a0a 55%), var(--bg);
+  background: radial-gradient(1200px 600px at 50% -20%, rgba(55,125,246,.22) 0%, #0a0a0a 55%), var(--bg);
   display:grid;
   place-items:center;
   overflow-y:auto;
@@ -72,7 +72,7 @@ const pageStyles = `
   border: 1px solid rgba(255,255,255,.1);
   border-radius: 20px;
   padding: clamp(20px, 4vw, 36px);
-  box-shadow: 0 10px 30px rgba(0,0,0,.45), 0 0 40px rgba(0,255,135,.07) inset;
+  box-shadow: 0 10px 30px rgba(0,0,0,.45), 0 0 40px rgba(55,125,246,.07) inset;
 }
 .notfound-root .title{
   display:flex;
@@ -86,11 +86,11 @@ const pageStyles = `
   letter-spacing:.02em;
   font-size: clamp(38px, 6vw, 72px);
   line-height:1;
-  background: linear-gradient(90deg, #fff, #b8ffd9 30%, #00ff87 60%, #fff);
+  background: linear-gradient(90deg, #fff, #d6e2f6 30%, #377df6 60%, #fff);
   -webkit-background-clip:text;
   background-clip:text;
   color:transparent;
-  text-shadow: 0 0 18px rgba(0,255,135,.25);
+  text-shadow: 0 0 18px rgba(55,125,246,.25);
 }
 .notfound-root .subtitle{
   margin:8px 0 0;
@@ -102,14 +102,14 @@ const pageStyles = `
   border:1px solid rgba(255,255,255,.12);
   border-radius:14px;
   overflow:hidden;
-  background:#0d0f0ed9;
+  background:#0d0e12d9;
 }
 .notfound-root .term-bar{
   display:flex;
   gap:8px;
   align-items:center;
   padding:10px 12px;
-  background:#111312;
+  background:#111318;
   border-bottom:1px solid rgba(255,255,255,.1);
 }
 .notfound-root .dot{
@@ -125,7 +125,7 @@ const pageStyles = `
   font-family: var(--ifm-font-family-monospace);
 }
 .notfound-root .prompt{
-  color:#00ff87;
+  color:#377df6;
 }
 .notfound-root .input{
   display:inline-block;
@@ -136,7 +136,7 @@ const pageStyles = `
   display:inline-block;
   width:8px;
   height:1.1em;
-  background:#00ff87;
+  background:#377df6;
   margin-left:2px;
   vertical-align:middle;
   animation: blink 1s steps(1) infinite;
@@ -150,7 +150,7 @@ const pageStyles = `
   margin:18px 0 0;
   padding:12px 16px;
   border-left:3px solid var(--accent);
-  background: rgba(0,255,135,.07);
+  background: rgba(55,125,246,.07);
   border-radius: 0 10px 10px 0;
   color:#dfeee6;
 }
@@ -172,9 +172,9 @@ const pageStyles = `
   padding:12px 18px;
   font-weight:700;
   letter-spacing:.2px;
-  color:#0a0a0a;
-  background:#00ff87;
-  box-shadow:0 8px 22px rgba(0,255,135,.25);
+  color:#ffffff;
+  background:#377df6;
+  box-shadow:0 8px 22px rgba(55,125,246,.25);
   cursor:pointer;
   text-decoration:none;
   display:inline-flex;
@@ -183,10 +183,10 @@ const pageStyles = `
 }
 .notfound-root .btn:hover{
   transform: translateY(-1px);
-  box-shadow:0 10px 26px rgba(0,255,135,.35);
+  box-shadow:0 10px 26px rgba(55,125,246,.35);
 }
 .notfound-root .btn.secondary{
-  color:#e8eeea;
+  color:#e8ebf0;
   background:transparent;
   box-shadow:none;
   border:1px solid rgba(255,255,255,.3);
@@ -194,7 +194,7 @@ const pageStyles = `
 .notfound-root .saber{
   width:min(450px, 46vw);
   height:auto;
-  filter: drop-shadow(0 0 16px rgba(0,255,135,.45));
+  filter: drop-shadow(0 0 16px rgba(55,125,246,.45));
 }
 .notfound-root .blade{
   transform-origin:left center;
@@ -256,7 +256,7 @@ const pageStyles = `
   border-radius:14px;
   min-height:180px;
   overflow:hidden;
-  background:#0d0f0e center/cover no-repeat;
+  background:#0d0e12 center/cover no-repeat;
   background-image: var(--scene-url);
 }
 .notfound-root .scene::after{
@@ -276,7 +276,7 @@ const pageStyles = `
   text-align:center;
 }
 .notfound-root a{
-  color:#4ade9a;
+  color:#a6bce2;
 }
 @media (prefers-reduced-motion: reduce){
   .notfound-root .stars,
@@ -495,7 +495,7 @@ export default function NotFound() {
                 <defs>
                   <linearGradient id="bladeGradient" x1="0" x2="1">
                     <stop offset="0%" stopColor="#d9ffe9" />
-                    <stop offset="100%" stopColor="#4dffab" />
+                    <stop offset="100%" stopColor="#7fabf9" />
                   </linearGradient>
                   <linearGradient id="bladeGradientPurple" x1="0" x2="1">
                     <stop offset="0%" stopColor="#f5e6ff" />
@@ -521,7 +521,7 @@ export default function NotFound() {
                   opacity=".95"
                   ref={bladeRef}
                 />
-                <rect x="120" y="20" width="360" height="50" rx="10" fill="#b8ffd9" opacity=".18" />
+                <rect x="120" y="20" width="360" height="50" rx="10" fill="#d6e2f6" opacity=".18" />
               </svg>
               <div>
                 <h1 id="notfound-title">404 — Archivo no encontrado</h1>
@@ -540,20 +540,20 @@ export default function NotFound() {
                 <div>
                   <span className="prompt">jedi@coruscant</span>
                   :
-                  <span style={{color: '#4ade9a'}}>~</span>$ buscar{' '}
+                  <span style={{color: '#a6bce2'}}>~</span>$ buscar{' '}
                   <span style={{color: '#b993ff'}}>{`"${currentPath}"`}</span>
                 </div>
                 <div style={{marginTop: '6px', color: '#b6c4bc'}}>
                   ⟶ Resultado:{' '}
                   <span style={{color: 'var(--danger)', fontWeight: 700}}>no encontrado</span> (código: 404)
                 </div>
-                <div style={{marginTop: '6px', color: '#4ade9a'}}>
+                <div style={{marginTop: '6px', color: '#a6bce2'}}>
                   Sugerencia: revisa el <em>holomapa</em> o vuelve al <em>templo</em>.
                 </div>
                 <div style={{marginTop: '12px'}}>
                   <span className="prompt">jedi@coruscant</span>
                   :
-                  <span style={{color: '#4ade9a'}}>~</span>$ <span className="input" aria-hidden="true">Introduce la contraseña ;)</span>
+                  <span style={{color: '#a6bce2'}}>~</span>$ <span className="input" aria-hidden="true">Introduce la contraseña ;)</span>
                   <span className="cursor" aria-hidden="true" />
                 </div>
               </div>

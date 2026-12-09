@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://pabpereza.dev"><img src="static/img/banner_github.jpg" alt="pabpereza.dev, DevOps, Seguridad, Cloud e IA" width="100%"></a>
+</p>
+
 # Hello there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> 
 
 [![YouTube Subscribers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpabpereza%2Fmediakit%2Fmain%2Fsrc%2Fdata%2Fmetrics.json&query=%24.global.totalProfessionals&label=Suscriptores&style=for-the-badge&logo=youtube&color=FF0000)](https://www.youtube.com/c/pabpereza?sub_confirmation=1)

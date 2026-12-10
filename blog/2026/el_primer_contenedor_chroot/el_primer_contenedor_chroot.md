@@ -1,6 +1,6 @@
 ---
 slug: el_primer_contenedor_es_de_1979_chroot
-title: El primer contenedor es de 1979, la historia que Docker no te cuenta
+title: El primer contenedor es de 1979, la historia antes de Docker
 description: Docker no inventó los contenedores. De chroot en 1979 a cgroups y namespaces, el recorrido de 30 años que hay debajo de cada docker run
 tags: [docker, contenedores, linux, curiosidades]
 keywords: [historia de los contenedores, chroot, freebsd jails, cgroups, namespaces linux, lxc, origen de docker, contenedor casero, unshare]

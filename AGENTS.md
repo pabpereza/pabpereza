@@ -73,8 +73,9 @@ youtube: <ID de 11 caracteres del vídeo del capítulo, solo si lo tiene>
 Los proyectos de video del canal (research, guiones, miniaturas, assets, SEO, posts de RRSS, sponsors) viven en `.channel/<slug>/` de este repositorio. **No** buscar en `~/youtube/` ni fuera de este repo.
 
 - Estructura por video: `.channel/<slug>/{research.md, script.md, assets.md, seo.md, social.md, thumbnails/, diagrams/}`
-- Las skills `/research`, `/guion`, `/assets`, `/revision`, `/social`, `/sponsors` operan sobre esta carpeta
-- **Edición de vídeo**: el agente **Gimli** y los comandos `/cortar` y `/montar` editan el vídeo largo desde el crudo (y **Bilbo** con `/shorts`, los verticales). El corte, montaje y render se hacen en **DaVinci Resolve Studio a través de su servidor MCP oficial** (`DaVinci_Resolve`, tools `mcp__DaVinci_Resolve__*`); el análisis (transcripción/EDL) y los gráficos alfa (Remotion) viven en `.channel/.video-editor/` (carpeta del repo del canal, ya no es submódulo), cuyos pipelines Python de Resolve son módulos importables desde el MCP (nunca `python3 pipelines/*.py`). Los masters finales se escriben en `.channel/<slug>/assets/`. Ver `.channel/.video-editor/CLAUDE.md`.
+- **Flujo de un vídeo**: el mapa de fases está en `.channel/.workflows/video.md` y lo orquesta la skill `/video <slug>` (lee el estado, hace en línea lo secuencial y propone sesiones paralelas preguntando antes)
+- Las skills `/research`, `/seo`, `/guion`, `/revision`, `/sponsors`, `/assets`, `/miniaturas`, `/animaciones`, `/social`, `/publicar` y `/youtube-studio` (en `.claude/skills/`) operan sobre esta carpeta. Los antiguos agentes de la Comarca (Frodo, Legolas, Merry, Gimli...) se sustituyeron por estas skills
+- **Edición de vídeo**: las skills `/cortar` y `/montar` editan el vídeo largo desde el crudo (y `/shorts`, los verticales), con la base común de la skill `resolve`. El corte, montaje y render se hacen en **DaVinci Resolve Studio a través de su servidor MCP oficial** (`DaVinci_Resolve`, tools `mcp__DaVinci_Resolve__*`); el análisis (transcripción/EDL) y los gráficos alfa (Remotion) viven en `.channel/.video-editor/` (carpeta del repo del canal, ya no es submódulo), cuyos pipelines Python de Resolve son módulos importables desde el MCP (nunca `python3 pipelines/*.py`). Los masters finales se escriben en `.channel/<slug>/assets/`. Ver `.channel/.video-editor/CLAUDE.md`.
 - Para videos ya publicados puede no quedar material provisional; en ese caso partir de la URL de YouTube (transcripción, metadatos) y reconstruir lo que se pida
 - Slug del proyecto = slug del video en YouTube (kebab-case)
 
@@ -91,7 +92,7 @@ Todo sale por el **MCP de Postiz** (con el texto aprobado y la hora decidida en 
 
 | Tipo | Destinos |
 |------|----------|
-| Vídeo largo | YouTube, lo sube Pablo desde Resolve (no pasa por Postiz); Gandalf aplica el SEO |
+| Vídeo largo | YouTube, lo sube Pablo desde Resolve (no pasa por Postiz); `/youtube-studio` aplica el SEO |
 | Short | Instagram, TikTok y YouTube Shorts |
 | Post puntual | X y Threads; Instagram si lleva foto; preguntar si también LinkedIn y Telegram |
 | Promo de vídeo nuevo | LinkedIn, X, Threads, Instagram y Telegram; Comunidad de YouTube vía Chrome |
@@ -124,7 +125,7 @@ Cuando trabajes en contenido de un curso específico, utiliza la skill correspon
 - Estructura el contenido con subtítulos claros
 - Usa listas y bullets para información concisa
 - Evita párrafos largos; máximo 4-5 líneas
-- **No uses Mermaid** en artículos nuevos. Para ilustrar conceptos técnicos usa el GIF web de las animaciones del vídeo asociado (las genera Merry en `.channel/<slug>/assets/`, `*-web.gif`), en la misma carpeta que el artículo o en `docs/cursos/<curso>/img/`
+- **No uses Mermaid** en artículos nuevos. Para ilustrar conceptos técnicos usa el GIF web de las animaciones del vídeo asociado (las genera la skill `/animaciones` en `.channel/<slug>/assets/`, `*-web.gif`), en la misma carpeta que el artículo o en `docs/cursos/<curso>/img/`
 - Usa ejemplos de código cuando sea relevante
 - Utiliza analogías y metáforas para facilitar la comprensión
 - El contenido debe estar enfocado al SEO pero sin ser 'clickbait'

@@ -27,6 +27,10 @@ const courses = [
     description: 'Seguridad dentro del ciclo de desarrollo: SAST, DAST, secretos y dependencias.',
   },
   {
+    id: 'seguridad-web', emoji: '🕸️', name: 'Seguridad web', tint: '#eeae3f',
+    description: 'Ataca y defiende aplicaciones web: el OWASP Top 10 en Python y Node.js.',
+  },
+  {
     id: 'mysql', emoji: '🐬', name: 'MySQL', tint: '#5ba3d9',
     description: 'SQL y administración de bases de datos, de las consultas básicas a producción.',
   },

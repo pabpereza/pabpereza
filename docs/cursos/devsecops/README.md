@@ -110,6 +110,7 @@ Este curso toca muchas tecnologías por encima. Si queremos profundizar en algun
 - **🐳 Docker** — contenedores desde cero: [Curso Docker](../docker/README.md)
 - **⚓️ Kubernetes** — incluye toda la seguridad a nivel CKS: [Curso Kubernetes](../kubernetes/README.md)
 - **⚙️ Ansible** — automatización y gestión de secretos: [Curso Ansible](../ansible/README.md)
+- **🕸️ Seguridad web** — cómo se explota y se arregla a mano cada fallo que aquí cazamos en el pipeline: [Curso Seguridad web](../seguridad-web/README.md)
 
 ## Contribuir
 

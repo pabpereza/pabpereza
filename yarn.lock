@@ -8741,10 +8741,10 @@ react-fast-compare@^3.2.0:
   resolved "https://registry.npmjs.org/react-fast-compare/-/react-fast-compare-3.2.2.tgz"
   integrity sha512-nsO+KSNgo1SbJqJEYRE9ERzo7YtYbou/OqjSQKxV7jcKox7+usiUVZOAC+XnDOABXggQTno0Y1CpVnuWEc1boQ==
 
-react-force-graph-2d@^1.29.2:
-  version "1.29.2"
-  resolved "https://registry.npmjs.org/react-force-graph-2d/-/react-force-graph-2d-1.29.2.tgz"
-  integrity sha512-ofAJXlnOufwViZ9YCV8c5S0ZEb2D1pXnD+j2NbVqSzgg217QiycTPrmKQsmODSg6aSssK5BdAX3vhCxM2YmGCQ==
+react-force-graph-2d@^1.29.3:
+  version "1.29.3"
+  resolved "https://registry.npmjs.org/react-force-graph-2d/-/react-force-graph-2d-1.29.3.tgz"
+  integrity sha512-hYhG2d/pI9T9WCS+X5voPCOQR1/4QhD+7o/Fc7KRorGa9ZtEhJkTE7JvznA/A8h8AsA6xqELIE2slUdTsStyOw==
   dependencies:
     force-graph "^1.52"
     prop-types "15"

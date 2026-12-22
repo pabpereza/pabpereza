@@ -111,22 +111,11 @@
       "connected": true
     },
     {
-      "id": "/docs/cursos/ansible/ansible_cicd_jenkins_github_actions",
-      "title": "21. Ansible en DevOps y CI/CD",
-      "type": "content",
-      "category": "docs",
-      "description": "Integra Ansible en tus pipelines. Ejecuta playbooks desde Jenkins y GitHub Actions, gestiona secretos y aplica despliegues rolling, blue-green y canary.",
-      "url": "/docs/cursos/ansible/ansible_cicd_jenkins_github_actions",
-      "slug": "ansible_cicd_jenkins_github_actions",
-      "val": 10,
-      "connected": true
-    },
-    {
       "id": "/docs/cursos/ansible",
       "title": "⚙️ Ansible",
       "type": "content",
       "category": "docs",
-      "description": "Curso de Ansible gratuito y en español, de cero a producción. 11 capítulos con inventarios, playbooks, roles, Vault, Docker, Kubernetes y CI/CD, con vídeo.",
+      "description": "Curso de Ansible gratuito y en español, de cero a producción. 10 capítulos con inventarios, playbooks, roles, Vault, Docker, Kubernetes y un proyecto final, con vídeo.",
       "url": "/docs/cursos/ansible",
       "slug": null,
       "val": 10,
@@ -1420,6 +1409,314 @@
       "connected": true
     },
     {
+      "id": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "title": "1. Cómo se rompe una web",
+      "type": "content",
+      "category": "docs",
+      "description": "Lo mínimo que hay que entender de HTTP para atacar y defender una aplicación web, qué hacen los flags HttpOnly, Secure y SameSite de las cookies, la política del mismo origen y el OWASP Top 10 2025 como mapa del curso.",
+      "url": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "slug": "como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "title": "2. Proxy de interceptación",
+      "type": "content",
+      "category": "docs",
+      "description": "Cómo ponerse en medio de cada petición entre el navegador y una aplicación web con mitmproxy para verla, pararla, cambiarla y repetirla, y cómo lanzar un primer escaneo automático con OWASP ZAP en Docker contra Juice Shop.",
+      "url": "/docs/cursos/seguridad-web/proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "slug": "proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "title": "3. Modelado de amenazas",
+      "type": "content",
+      "category": "docs",
+      "description": "Qué es el modelado de amenazas, cómo aplicar STRIDE componente a componente sobre la arquitectura de una aplicación web real como Juice Shop y cómo convertir la lista de amenazas en el plan de qué probar y qué arreglar primero.",
+      "url": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "slug": "modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "title": "4. Reconocimiento",
+      "type": "content",
+      "category": "docs",
+      "description": "Cómo averigua un atacante todo lo que tenemos expuesto antes de atacar, con reconocimiento pasivo (certificados, DNS, Shodan y Google dorks) y activo (nmap, ffuf y el código del frontend) contra Juice Shop y VAmPI.",
+      "url": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "slug": "reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "title": "5. Ataques al login",
+      "type": "content",
+      "category": "docs",
+      "description": "Cómo se fuerza un formulario de login, por qué un rate limiting basado en X-Forwarded-For no protege nada y cómo arreglarlo en Express y Flask, con OWASP Juice Shop y VAmPI como laboratorio.",
+      "url": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "slug": "ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "title": "6. Sesiones web",
+      "type": "content",
+      "category": "docs",
+      "description": "Qué hace segura una sesión web, por qué un token legible desde JavaScript es un regalo para un XSS y cómo configurar las cookies de sesión en Flask y en express-session, con OWASP Juice Shop como laboratorio.",
+      "url": "/docs/cursos/seguridad-web/seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "slug": "seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/mfa_con_totp_y_passkeys_y_por_que_el_phishing_se_salta_el_mfa_debil",
+      "title": "7. MFA",
+      "type": "content",
+      "category": "docs",
+      "description": "Cómo funcionan el TOTP y las passkeys, qué ataques paran y cuáles no, y cómo implementar el segundo factor en Python con pyotp y en Node.js con otplib, rompiendo antes el 2FA y las passkeys de OWASP Juice Shop.",
+      "url": "/docs/cursos/seguridad-web/mfa_con_totp_y_passkeys_y_por_que_el_phishing_se_salta_el_mfa_debil",
+      "slug": "mfa_con_totp_y_passkeys_y_por_que_el_phishing_se_salta_el_mfa_debil",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/sso_con_openid_connect_y_keycloak_en_flask_y_express",
+      "title": "8. SSO con OpenID Connect",
+      "type": "content",
+      "category": "docs",
+      "description": "Qué es OpenID Connect, cómo funciona el flujo de código con state y PKCE, y cómo integrar Keycloak en una aplicación Flask con Authlib y en una Express con openid-client, con MFA centralizado.",
+      "url": "/docs/cursos/seguridad-web/sso_con_openid_connect_y_keycloak_en_flask_y_express",
+      "slug": "sso_con_openid_connect_y_keycloak_en_flask_y_express",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "title": "9. Control de acceso",
+      "type": "content",
+      "category": "docs",
+      "description": "Por qué el control de acceso roto es el fallo número uno del OWASP Top 10, cómo explotar IDOR, escalada vertical y mass assignment en OWASP Juice Shop y VAmPI, y cómo comprobar la autorización en Flask y Express.",
+      "url": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "slug": "control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "title": "10. SSRF",
+      "type": "content",
+      "category": "docs",
+      "description": "Qué es un SSRF, por qué permite llegar a servicios internos y a los metadatos de la nube, cómo explotarlo en OWASP Juice Shop y cómo defenderse en Python y Node.js con lista blanca, solo HTTPS y sin seguir redirecciones.",
+      "url": "/docs/cursos/seguridad-web/ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "slug": "ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "title": "11. JWT",
+      "type": "content",
+      "category": "docs",
+      "description": "Cómo es un JWT por dentro, cómo se falsifica con alg none, con una clave débil o confundiendo algoritmos, y cómo validarlo bien con PyJWT y jsonwebtoken, rompiendo antes los de OWASP Juice Shop y VAmPI.",
+      "url": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "slug": "seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "title": "12. Inyección SQL y de comandos",
+      "type": "content",
+      "category": "docs",
+      "description": "Aprende cómo funciona una inyección SQL y de comandos explotándola en OWASP Juice Shop y VAmPI, automatiza el ataque con sqlmap y corrígelo en Flask y Express con consultas parametrizadas y mínimo privilegio.",
+      "url": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "slug": "inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "title": "13. XSS y CSP",
+      "type": "content",
+      "category": "docs",
+      "description": "Aprende a explotar XSS reflejado, almacenado y basado en DOM en OWASP Juice Shop y a corregirlo en Flask y Express con codificación de salida por contexto, sanitizado y una Content Security Policy con helmet y flask-talisman.",
+      "url": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "slug": "xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/csrf_samesite_y_tokens_anti_csrf_en_flask_y_express",
+      "title": "14. CSRF",
+      "type": "content",
+      "category": "docs",
+      "description": "Aprende qué es un ataque CSRF, por qué el reto de OWASP Juice Shop ya no funciona en los navegadores modernos y cómo proteger Flask y Express con SameSite, tokens anti-CSRF y cabeceras Fetch Metadata.",
+      "url": "/docs/cursos/seguridad-web/csrf_samesite_y_tokens_anti_csrf_en_flask_y_express",
+      "slug": "csrf_samesite_y_tokens_anti_csrf_en_flask_y_express",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "title": "15. Configuración segura",
+      "type": "content",
+      "category": "docs",
+      "description": "Aprende a bastionar una aplicación web en Python y Node.js. Cerramos el modo debug, las trazas de error que se filtran al cliente, la versión que regalamos, las cabeceras de seguridad, un CORS mal hecho y dónde se termina el TLS.",
+      "url": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "slug": "configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/almacenar_contrasenas_de_forma_segura_con_argon2id_y_bcrypt",
+      "title": "16. Contraseñas",
+      "type": "content",
+      "category": "docs",
+      "description": "Por qué MD5 y SHA sin sal se rompen en segundos y cómo guardar contraseñas bien, con Argon2id o bcrypt y los parámetros que recomienda OWASP, en Flask y Express, con una migración que no obliga a nadie a cambiar su contraseña.",
+      "url": "/docs/cursos/seguridad-web/almacenar_contrasenas_de_forma_segura_con_argon2id_y_bcrypt",
+      "slug": "almacenar_contrasenas_de_forma_segura_con_argon2id_y_bcrypt",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/waf_y_rate_limiting_que_paran_y_que_no_con_modsecurity_y_owasp_crs",
+      "title": "17. WAF y rate limiting",
+      "type": "content",
+      "category": "docs",
+      "description": "Montamos ModSecurity con las reglas OWASP CRS delante de una aplicación vulnerable, repetimos los ataques del curso y vemos qué bloquea, cómo se le intenta evadir y por qué no para los fallos de lógica ni de autorización.",
+      "url": "/docs/cursos/seguridad-web/waf_y_rate_limiting_que_paran_y_que_no_con_modsecurity_y_owasp_crs",
+      "slug": "waf_y_rate_limiting_que_paran_y_que_no_con_modsecurity_y_owasp_crs",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "title": "18. Secretos en Git",
+      "type": "content",
+      "category": "docs",
+      "description": "Por qué una clave en el código acaba en manos de cualquiera, qué encuentra gitleaks en OWASP Juice Shop y VAmPI, qué se le escapa y cómo sacar los secretos del código en Flask y Express.",
+      "url": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "slug": "secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "title": "19. SAST",
+      "type": "content",
+      "category": "docs",
+      "description": "Pasamos Semgrep con las reglas de Python, Flask, Node.js y Express por el código de OWASP Juice Shop y VAmPI, comparamos los hallazgos con lo que explotamos a mano y escribimos reglas propias para lo que se escapa.",
+      "url": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "slug": "sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "title": "20. Dependencias y SBOM",
+      "type": "content",
+      "category": "docs",
+      "description": "Qué librerías arrastra una aplicación web, cómo encontrar las vulnerables con npm audit, pip-audit, Syft y Grype en OWASP Juice Shop y VAmPI, y cómo saber si tu versión de Node o de Python sigue teniendo soporte.",
+      "url": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "slug": "dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/dast_con_owasp_zap_contra_una_aplicacion_web_vulnerable",
+      "title": "21. DAST",
+      "type": "content",
+      "category": "docs",
+      "description": "Escaneamos OWASP Juice Shop y la API VAmPI con OWASP ZAP desde Docker, con zap-baseline y zap-api-scan, comparamos el informe con lo que explotamos a mano y vemos por qué un escaneo activo nunca se lanza contra producción.",
+      "url": "/docs/cursos/seguridad-web/dast_con_owasp_zap_contra_una_aplicacion_web_vulnerable",
+      "slug": "dast_con_owasp_zap_contra_una_aplicacion_web_vulnerable",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "title": "22. IA y código seguro",
+      "type": "content",
+      "category": "docs",
+      "description": "Qué puede hacer un asistente de IA revisando código frente a un SAST como Semgrep, qué información no debe salir nunca hacia un chat y cómo se rompe una aplicación que usa un LLM por dentro, con el chatbot de OWASP Juice Shop.",
+      "url": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "slug": "ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "title": "23. Qué caza cada herramienta",
+      "type": "content",
+      "category": "docs",
+      "description": "Juntamos gitleaks, Semgrep, el análisis de dependencias y OWASP ZAP en una tabla con los fallos que explotamos en Juice Shop y VAmPI, decidimos qué corta el pipeline y qué solo se informa, y vemos qué no caza ninguna herramienta.",
+      "url": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "slug": "que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "title": "24. Diseño seguro",
+      "type": "content",
+      "category": "docs",
+      "description": "Cómo convertir las amenazas del modelado STRIDE en requisitos que se pueden comprobar, por qué un error no debe enseñar nada al usuario y qué significa fallar cerrado, con ejemplos probados en Flask y Express.",
+      "url": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "slug": "diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "title": "25. Logs y alertas",
+      "type": "content",
+      "category": "docs",
+      "description": "Qué debe registrar una aplicación web para investigar un ataque sin guardar contraseñas ni tokens, cómo reconocer una inyección SQL o una fuerza bruta en el log de nginx y cómo escribir logs seguros con logging de Python y pino.",
+      "url": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "slug": "logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/deteccion_y_bloqueo_de_ataques_web_con_crowdsec",
+      "title": "26. CrowdSec",
+      "type": "content",
+      "category": "docs",
+      "description": "Monta CrowdSec delante de una aplicación web vulnerable para que lea el log de nginx, detecte sqlmap, fuerza bruta y sondeos de inyección y los bloquee con un bouncer, y aprende qué ataques se le escapan.",
+      "url": "/docs/cursos/seguridad-web/deteccion_y_bloqueo_de_ataques_web_con_crowdsec",
+      "slug": "deteccion_y_bloqueo_de_ataques_web_con_crowdsec",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "title": "27. ASVS",
+      "type": "content",
+      "category": "docs",
+      "description": "Usa OWASP ASVS 5.0 para convertir lo aprendido en una lista de comprobación de seguridad verificable, auditar una aplicación web con ella y transformar los fallos en una hoja de ruta con responsables y plazos.",
+      "url": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "slug": "owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "val": 10,
+      "connected": true
+    },
+    {
+      "id": "/docs/cursos/seguridad-web",
+      "title": "🕸️ Seguridad web",
+      "type": "content",
+      "category": "docs",
+      "description": "Curso gratuito de seguridad web en español. Aprende a explotar y a corregir los fallos del OWASP Top 10 2025 con OWASP Juice Shop y VAmPI, con ejemplos de código vulnerable y su arreglo en Flask y Express.",
+      "url": "/docs/cursos/seguridad-web",
+      "slug": null,
+      "val": 10,
+      "connected": true
+    },
+    {
       "id": "/docs/cursos/vim/introduccion_vim",
       "title": "1. Introducción a Vim",
       "type": "content",
@@ -2003,6 +2300,17 @@
       "connected": true
     },
     {
+      "id": "/blog/el_primer_contenedor_es_de_1979_chroot",
+      "title": "El primer contenedor es de 1979, la historia antes de Docker",
+      "type": "content",
+      "category": "blog",
+      "description": "Docker no inventó los contenedores. De chroot en 1979 a cgroups y namespaces, el recorrido de 30 años que hay debajo de cada docker run",
+      "url": "/blog/el_primer_contenedor_es_de_1979_chroot",
+      "slug": "el_primer_contenedor_es_de_1979_chroot",
+      "val": 10,
+      "connected": true
+    },
+    {
       "id": "/blog/entrar_en_it_2026",
       "title": "Cómo entrar en IT en 2026 - realidad, retos y oportunidades",
       "type": "content",
@@ -2135,11 +2443,6 @@
     },
     {
       "source": "/docs/cursos/ansible/ansible_seguridad_vault_ssh_credenciales",
-      "target": "/docs/cursos/ansible/ansible_cicd_jenkins_github_actions",
-      "type": "internal_link"
-    },
-    {
-      "source": "/docs/cursos/ansible/ansible_seguridad_vault_ssh_credenciales",
       "target": "/docs/cursos/ansible/ansible_modulos_idempotencia",
       "type": "internal_link"
     },
@@ -2186,16 +2489,6 @@
     {
       "source": "/docs/cursos/ansible/ansible_proyecto_final_infraestructura_quotes",
       "target": "/docs/cursos/ansible/ansible_errores_depuracion",
-      "type": "internal_link"
-    },
-    {
-      "source": "/docs/cursos/ansible/ansible_proyecto_final_infraestructura_quotes",
-      "target": "/docs/cursos/ansible/ansible_cicd_jenkins_github_actions",
-      "type": "internal_link"
-    },
-    {
-      "source": "/docs/cursos/ansible/ansible_cicd_jenkins_github_actions",
-      "target": "/docs/cursos/ansible",
       "type": "internal_link"
     },
     {
@@ -2609,6 +2902,16 @@
       "type": "internal_link"
     },
     {
+      "source": "/docs/cursos/devsecops/sast_analisis_estatico_de_codigo_con_semgrep_y_sonarqube",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/devsecops/sast_analisis_estatico_de_codigo_con_semgrep_y_sonarqube",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
       "source": "/docs/cursos/devsecops/escanear_imagenes_de_contenedor_con_trivy_cves_severidades_y_gates",
       "target": "/blog/analizar_seguridad_docker",
       "type": "internal_link"
@@ -2654,6 +2957,16 @@
       "type": "internal_link"
     },
     {
+      "source": "/docs/cursos/devsecops/dast_con_owasp_zap_escanea_tu_aplicacion_en_ejecucion_desde_el_pipeline",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/devsecops/dast_con_owasp_zap_escanea_tu_aplicacion_en_ejecucion_desde_el_pipeline",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
       "source": "/docs/cursos/devsecops/pipeline_devsecops_completo_en_github_actions_security_gates_y_sarif",
       "target": "/blog/ruta_devsecops_recomendaciones_2025",
       "type": "internal_link"
@@ -2696,6 +3009,11 @@
     {
       "source": "/docs/cursos/devsecops",
       "target": "/docs/cursos/ansible",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/devsecops",
+      "target": "/docs/cursos/seguridad-web",
       "type": "internal_link"
     },
     {
@@ -3979,6 +4297,791 @@
       "type": "internal_link"
     },
     {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/csrf_samesite_y_tokens_anti_csrf_en_flask_y_express",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/almacenar_contrasenas_de_forma_segura_con_argon2id_y_bcrypt",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/mfa_con_totp_y_passkeys_y_por_que_el_phishing_se_salta_el_mfa_debil",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/sso_con_openid_connect_y_keycloak_en_flask_y_express",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "target": "/docs/cursos/seguridad-web/deteccion_y_bloqueo_de_ataques_web_con_crowdsec",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "target": "/docs/cursos/seguridad-web/ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "target": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "target": "/docs/cursos/seguridad-web/dast_con_owasp_zap_contra_una_aplicacion_web_vulnerable",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "target": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "target": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "target": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "target": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "target": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "target": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "target": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "target": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "target": "/docs/cursos/seguridad-web/seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "target": "/docs/cursos/seguridad-web/csrf_samesite_y_tokens_anti_csrf_en_flask_y_express",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "target": "/docs/cursos/seguridad-web/mfa_con_totp_y_passkeys_y_por_que_el_phishing_se_salta_el_mfa_debil",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/mfa_con_totp_y_passkeys_y_por_que_el_phishing_se_salta_el_mfa_debil",
+      "target": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/mfa_con_totp_y_passkeys_y_por_que_el_phishing_se_salta_el_mfa_debil",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/mfa_con_totp_y_passkeys_y_por_que_el_phishing_se_salta_el_mfa_debil",
+      "target": "/docs/cursos/seguridad-web/sso_con_openid_connect_y_keycloak_en_flask_y_express",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/sso_con_openid_connect_y_keycloak_en_flask_y_express",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "target": "/docs/cursos/seguridad-web/ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "target": "/docs/cursos/seguridad-web/csrf_samesite_y_tokens_anti_csrf_en_flask_y_express",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "target": "/docs/cursos/seguridad-web/sso_con_openid_connect_y_keycloak_en_flask_y_express",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "target": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "target": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "target": "/docs/cursos/seguridad-web/csrf_samesite_y_tokens_anti_csrf_en_flask_y_express",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/csrf_samesite_y_tokens_anti_csrf_en_flask_y_express",
+      "target": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "target": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "target": "/docs/cursos/seguridad-web/almacenar_contrasenas_de_forma_segura_con_argon2id_y_bcrypt",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/almacenar_contrasenas_de_forma_segura_con_argon2id_y_bcrypt",
+      "target": "/docs/cursos/seguridad-web/waf_y_rate_limiting_que_paran_y_que_no_con_modsecurity_y_owasp_crs",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/waf_y_rate_limiting_que_paran_y_que_no_con_modsecurity_y_owasp_crs",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/waf_y_rate_limiting_que_paran_y_que_no_con_modsecurity_y_owasp_crs",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/waf_y_rate_limiting_que_paran_y_que_no_con_modsecurity_y_owasp_crs",
+      "target": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/waf_y_rate_limiting_que_paran_y_que_no_con_modsecurity_y_owasp_crs",
+      "target": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "target": "/docs/cursos/devsecops/gestion_de_secretos_en_produccion_con_hashicorp_vault_y_external_secrets",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "target": "/docs/cursos/devsecops/detectar_secretos_en_el_codigo_con_gitleaks_pre_commit_e_historial",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "target": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "target": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "target": "/docs/cursos/devsecops/sast_analisis_estatico_de_codigo_con_semgrep_y_sonarqube",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "target": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "target": "/docs/cursos/seguridad-web/ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "target": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "target": "/docs/cursos/seguridad-web/almacenar_contrasenas_de_forma_segura_con_argon2id_y_bcrypt",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "target": "/docs/cursos/devsecops/sbom_y_firma_de_imagenes_inventario_con_syft_y_firma_con_cosign",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "target": "/docs/cursos/devsecops/analisis_de_dependencias_vulnerables_sca_con_trivy_dependabot_y_renovate",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "target": "/docs/cursos/seguridad-web/dast_con_owasp_zap_contra_una_aplicacion_web_vulnerable",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/dast_con_owasp_zap_contra_una_aplicacion_web_vulnerable",
+      "target": "/docs/cursos/devsecops/dast_con_owasp_zap_escanea_tu_aplicacion_en_ejecucion_desde_el_pipeline",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/dast_con_owasp_zap_contra_una_aplicacion_web_vulnerable",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/dast_con_owasp_zap_contra_una_aplicacion_web_vulnerable",
+      "target": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/dast_con_owasp_zap_contra_una_aplicacion_web_vulnerable",
+      "target": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "target": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "target": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "target": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "target": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "target": "/docs/cursos/devsecops/pipeline_devsecops_completo_en_github_actions_security_gates_y_sarif",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "target": "/docs/cursos/devsecops/sbom_y_firma_de_imagenes_inventario_con_syft_y_firma_con_cosign",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "target": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "target": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "target": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "target": "/docs/cursos/seguridad-web/ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "target": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "target": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "target": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "target": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "target": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "target": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "target": "/docs/cursos/seguridad-web/deteccion_y_bloqueo_de_ataques_web_con_crowdsec",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/deteccion_y_bloqueo_de_ataques_web_con_crowdsec",
+      "target": "/docs/cursos/seguridad-web/waf_y_rate_limiting_que_paran_y_que_no_con_modsecurity_y_owasp_crs",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/deteccion_y_bloqueo_de_ataques_web_con_crowdsec",
+      "target": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/devsecops",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/csrf_samesite_y_tokens_anti_csrf_en_flask_y_express",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/almacenar_contrasenas_de_forma_segura_con_argon2id_y_bcrypt",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "target": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/devops",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/docker",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/como_funciona_y_como_se_rompe_una_aplicacion_web_http_cookies_y_owasp_top_10",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/proxy_de_interceptacion_con_mitmproxy_y_primer_escaneo_con_owasp_zap",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/modelado_de_amenazas_con_stride_antes_de_escribir_codigo",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/reconocimiento_web_subdominios_endpoints_ocultos_y_superficie_de_ataque",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/ataques_al_login_fuerza_bruta_enumeracion_y_recuperacion_de_contrasena",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/seguridad_de_sesiones_web_cookies_fijacion_caducidad_y_cierre_de_sesion",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/mfa_con_totp_y_passkeys_y_por_que_el_phishing_se_salta_el_mfa_debil",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/sso_con_openid_connect_y_keycloak_en_flask_y_express",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/control_de_acceso_idor_bola_escalada_de_privilegios_y_mass_assignment",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/ssrf_cuando_el_servidor_hace_las_peticiones_por_ti_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/seguridad_jwt_validar_la_firma_el_algoritmo_y_la_caducidad",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/inyeccion_sql_y_de_comandos_con_sqlmap_y_consultas_parametrizadas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/xss_reflejado_almacenado_y_dom_codificacion_de_salida_y_csp",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/csrf_samesite_y_tokens_anti_csrf_en_flask_y_express",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/configuracion_segura_del_servidor_web_modo_debug_cabeceras_cors_y_tls",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/almacenar_contrasenas_de_forma_segura_con_argon2id_y_bcrypt",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/waf_y_rate_limiting_que_paran_y_que_no_con_modsecurity_y_owasp_crs",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/secretos_en_el_historial_de_git_y_proteccion_de_ramas",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/sast_con_semgrep_para_python_y_node_encontrar_inyecciones_y_xss",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/dependencias_vulnerables_versiones_sin_soporte_y_sbom_en_python_y_node",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/dast_con_owasp_zap_contra_una_aplicacion_web_vulnerable",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/ia_en_la_revision_de_codigo_seguro_ventajas_riesgos_y_prompt_injection",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/que_herramienta_de_seguridad_detecta_cada_vulnerabilidad_web",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/diseno_seguro_requisitos_de_seguridad_y_errores_que_fallan_cerrados",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/logs_de_seguridad_que_registrar_y_como_ver_un_ataque_web",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/deteccion_y_bloqueo_de_ataques_web_con_crowdsec",
+      "type": "internal_link"
+    },
+    {
+      "source": "/docs/cursos/seguridad-web",
+      "target": "/docs/cursos/seguridad-web/owasp_asvs_como_lista_de_comprobacion_y_hoja_de_ruta_de_seguridad",
+      "type": "internal_link"
+    },
+    {
       "source": "/docs/cursos/vim",
       "target": "/docs/cursos/vim/introduccion_vim",
       "type": "internal_link"
@@ -4036,6 +5139,21 @@
     {
       "source": "/blog/cadena_de_suministro_de_software_php2shell",
       "target": "/docs/cursos/devsecops/escanear_imagenes_de_contenedor_con_trivy_cves_severidades_y_gates",
+      "type": "internal_link"
+    },
+    {
+      "source": "/blog/el_primer_contenedor_es_de_1979_chroot",
+      "target": "/docs/cursos/docker/curso_de_docker_desde_cero",
+      "type": "internal_link"
+    },
+    {
+      "source": "/blog/el_primer_contenedor_es_de_1979_chroot",
+      "target": "/docs/cursos/docker/limites_y_control_de_recursos_en_docker",
+      "type": "internal_link"
+    },
+    {
+      "source": "/blog/el_primer_contenedor_es_de_1979_chroot",
+      "target": "/docs/cursos/docker/seguridad_de_imagenes_docker_usuario_no_root_read_only_y_capabilities",
       "type": "internal_link"
     },
     {

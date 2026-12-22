@@ -32,7 +32,7 @@
     "prism-react-renderer": "^2.4.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "react-force-graph-2d": "^1.29.2",
+    "react-force-graph-2d": "^1.29.3",
     "react-github-btn": "^1.4.0"
   },
   "devDependencies": {

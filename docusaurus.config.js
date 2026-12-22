@@ -377,6 +377,12 @@ const config = {
             from: '/docs/cursos/ansible/ansible_entornos_reales_proyecto_final',
             to: '/docs/cursos/ansible/ansible_proyecto_final_infraestructura_quotes',
           },
+          // Capitulo 21 (CI/CD) retirado del curso el 2026-12-21; el articulo
+          // vive en .channel/ansible/21-cicd/ por si se retoma
+          {
+            from: '/docs/cursos/ansible/ansible_cicd_jenkins_github_actions',
+            to: '/docs/cursos/ansible',
+          },
           // Comunidad Sudoers by pabpereza; si cambia la invitacion, solo se toca aqui
           {
             from: '/discord',

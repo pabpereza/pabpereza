@@ -1,9 +1,9 @@
 ---
 title: Curso de Ansible desde cero - gratis y en español
 description: >-
-  Curso de Ansible gratuito y en español, de cero a producción. 11 capítulos
-  con inventarios, playbooks, roles, Vault, Docker, Kubernetes y CI/CD, con
-  vídeo.
+  Curso de Ansible gratuito y en español, de cero a producción. 10 capítulos
+  con inventarios, playbooks, roles, Vault, Docker, Kubernetes y un proyecto
+  final, con vídeo.
 image: 'https://pabpereza.dev/img/banner_ansible.jpg'
 keywords:
   - ansible
@@ -32,7 +32,7 @@ sidebar_label: ⚙️ Ansible
 
 # Curso de Ansible desde cero
 
-Este es un **curso de Ansible gratuito y en español**, pensado para llevarnos de cero a usar Ansible en producción. Son **11 capítulos** que podemos seguir por escrito en esta web o en **vídeo, un capítulo por vídeo**, con un laboratorio de prácticas basado en contenedores para que ejecutemos todo en nuestra propia máquina sin necesidad de servidores.
+Este es un **curso de Ansible gratuito y en español**, pensado para llevarnos de cero a usar Ansible en producción. Son **10 capítulos** que podemos seguir por escrito en esta web o en **vídeo, un capítulo por vídeo**, con un laboratorio de prácticas basado en contenedores para que ejecutemos todo en nuestra propia máquina sin necesidad de servidores.
 
 ![Banner del curso de Ansible gratuito en español](img/banner_ansible.webp)
 
@@ -50,7 +50,7 @@ Este curso nos lleva desde **cero conocimiento** hasta dominar la automatizació
 
 - **Administradores de sistemas** que quieren dejar de hacer tareas a mano
 - **Desarrolladores** que necesitan provisionar entornos repetibles
-- **Profesionales DevOps** que buscan integrar Ansible en su CI/CD
+- **Profesionales DevOps** que buscan automatizar despliegues repetibles
 - **Estudiantes** que empiezan con Infraestructura como Código (IaC)
 
 ## Qué vamos a aprender
@@ -61,8 +61,8 @@ Al terminar seremos capaces de:
 - Escribir playbooks idempotentes y reutilizables con roles
 - Gestionar secretos de forma segura con Ansible Vault
 - Desplegar aplicaciones, contenedores y clústeres Kubernetes
-- Integrar Ansible en pipelines de Jenkins y GitHub Actions
-- Aplicar estrategias de despliegue (rolling, blue-green, canary)
+- Depurar playbooks y desplegar de forma escalonada con rollback automático
+- Montar una infraestructura real de tres servidores de principio a fin
 
 ## Requisitos previos
 
@@ -95,12 +95,6 @@ No necesitamos experiencia previa con Ansible ni saber programar. Con esto basta
 * [🔧 9. Errores y depuración](./109.Errores_depuracion.md) — block/rescue/always, failed_when y troubleshooting de playbooks
 * [🏗️ 10. Proyecto Final](./110.Proyecto_final.md) — Despliega una app real en tres servidores con balanceo Nginx, roles, Vault y firewall
 
-### 🟣 Bloque III — Ansible Intermedio
-
-*Fuera del núcleo introductorio de 10 vídeos: contenido de nivel avanzado.*
-
-* [🚀 21. Ansible en CI/CD](./201.CICD.md) — Jenkins, GitHub Actions y estrategias de despliegue
-
 ## El curso en vídeo
 
 Cada capítulo de este curso corresponde a **un vídeo** de la [lista de reproducción del Curso de Ansible en YouTube](https://www.youtube.com/playlist?list=PLYBkVGIKe6Nk). Podemos seguirlo leyendo, viendo los vídeos o combinando ambos: el contenido es el mismo y está pensado para saltar a cualquier tema sin perder el hilo.
@@ -115,7 +109,7 @@ Cada capítulo de este curso corresponde a **un vídeo** de la [lista de reprodu
 | 6. Variables y control de flujo | [Variables, facts y control de flujo](https://youtu.be/VgIFJiAj0e4) |
 | 7. Roles, templates y Galaxy | [Roles y Ansible Galaxy](https://youtu.be/5tH-uroFfW8) |
 | 8. Seguridad y credenciales | [Ansible Vault](https://youtu.be/G_pQJY8ssFQ) |
-| 9, 10 y 21 | En grabación — publicación semanal |
+| 9 y 10 | En grabación — publicación semanal |
 
 > 🔔 El curso está en publicación activa: [suscríbete al canal](https://www.youtube.com/@Pabpereza?sub_confirmation=1) para recibir cada capítulo nuevo.
 
@@ -143,7 +137,7 @@ Linux básico de terminal y saber qué es SSH. Nada más: la sintaxis YAML se ex
 
 ### ¿Este curso equivale a "Ansible for the Absolute Beginners"?
 
-Cubre el mismo terreno que los cursos introductorios de pago tipo "Ansible for the Absolute Beginner" —instalación, inventarios, playbooks, variables, roles, Vault— y añade bloques que esos no suelen tocar: integración con Docker y Kubernetes, CI/CD con Jenkins y GitHub Actions y un proyecto final multi-servidor. En español y gratis.
+Cubre el mismo terreno que los cursos introductorios de pago tipo "Ansible for the Absolute Beginner" —instalación, inventarios, playbooks, variables, roles, Vault— y añade bloques que esos no suelen tocar: integración con Docker y Kubernetes, depuración y despliegues con rollback y un proyecto final multi-servidor. En español y gratis.
 
 ### ¿Qué diferencia hay entre Ansible y Ansible Automation Platform?
 

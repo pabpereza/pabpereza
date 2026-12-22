@@ -6,6 +6,7 @@ tags: [kubernetes, seguridad, devsecops, contenedores]
 keywords: [4c seguridad kubernetes, 4c cloud native security, seguridad kubernetes, kubernetes security, cloud cluster container code, hardening kubernetes, pod security admission, rbac kubernetes, network policies, seguridad contenedores, devsecops kubernetes, buenas practicas seguridad kubernetes]
 authors: pabpereza
 date: 2026-11-16
+image: ./4c-seguridad-kubernetes-portada.png
 draft: true
 ---
 
@@ -18,6 +19,8 @@ Ese mapa es el modelo de las **4C**: **Cloud, Cluster, Container y Code**. En es
 ## ¿Qué son las 4C?
 
 Son cuatro capas de seguridad, cada una dentro de la anterior, como unas muñecas rusas. El código vive dentro de un contenedor, el contenedor corre en un clúster y el clúster se apoya en una infraestructura, sea un proveedor cloud o tu propio CPD (centro de procesamiento de datos).
+
+![Las 4C de la seguridad cloud native, cuatro capas anidadas, Cloud, Cluster, Container y Code](./4c-seguridad-kubernetes-16x9.png)
 
 | Capa | Qué protege | Ejemplos |
 |---|---|---|

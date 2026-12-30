@@ -1,5 +1,5 @@
 ---
-title: 🐬 Curso MySQL Gratuito - De Principiante a Experto
+title: 🐬 Curso de MySQL gratis en español - desde cero
 description: >-
   Curso completo de MySQL gratuito en español. Desde los fundamentos de SQL 
   hasta la administración avanzada, optimización de consultas y seguridad.
@@ -24,6 +24,7 @@ tags:
   - backend
   - cursos
 sidebar_label: 🐬 MySQL
+image: 'https://pabpereza.dev/img/banner_mysql.png'
 ---
 
 # Curso MySQL - De cero a Administrador de Bases de Datos

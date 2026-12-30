@@ -1,5 +1,5 @@
 ---
-title: Cheatsheet DevSecOps - comandos de gitleaks, Semgrep, Trivy, Checkov y Cosign
+title: Cheatsheet DevSecOps - Gitleaks, Semgrep, Trivy y Cosign
 description: >-
   Referencia rápida con todos los comandos del curso de DevSecOps. Detección de
   secretos, SAST, análisis de dependencias, escaneo de imágenes, SBOM, firma,
@@ -41,26 +41,26 @@ cd devsecops-demo
 
 ```bash
 # Analizar todo el historial del repositorio
-docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:latest detect -s /repo -v
+docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:latest git /repo -v
 
 # Analizar solo lo que está en staging (antes del commit)
-docker run --rm -v "$PWD:/repo" -w /repo zricethezav/gitleaks:latest protect --staged -v
+docker run --rm -v "$PWD:/repo" -w /repo zricethezav/gitleaks:latest git --pre-commit --staged -v
 
 # Analizar el directorio sin mirar el historial de git
-docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:latest detect -s /repo --no-git
+docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:latest dir /repo
 
 # Generar informe en JSON
 docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:latest \
-  detect -s /repo -f json -r /repo/gitleaks.json
+  git /repo -f json -r /repo/gitleaks.json
 ```
 
 Hook de pre-commit:
 
 ```bash
-# .git/hooks/pre-commit  (recuerda: chmod +x)
 #!/bin/sh
+# .git/hooks/pre-commit  (recuerda: chmod +x)
 docker run --rm -v "$PWD:/repo" -w /repo \
-  zricethezav/gitleaks:latest protect --staged || {
+  zricethezav/gitleaks:latest git --pre-commit --staged || {
     echo "❌ Secreto detectado. Commit abortado."
     exit 1
   }
@@ -154,7 +154,7 @@ docker run --rm -v /var/run/docker.sock:/var/run/docker.sock \
 
 ```
 # CVE-2019-1010022: glibc, disputado por el proyecto, sin parche.
-# Revisar: 2026-12-01
+# Revisar: 2027-06-01
 CVE-2019-1010022
 ```
 
@@ -191,7 +191,7 @@ docker run --rm -e COSIGN_PASSWORD --network host -v "$PWD:/w" -w /w $C \
   verify --key cosign.pub --insecure-ignore-tlog=true localhost:5001/demo:1.0
 ```
 
-Firma sin claves en GitHub Actions (requiere `permissions: id-token: write`):
+Firma sin claves en GitHub Actions (requiere `id-token: write` y `packages: write`):
 
 ```bash
 cosign sign --yes ghcr.io/usuario/imagen@sha256:abc...

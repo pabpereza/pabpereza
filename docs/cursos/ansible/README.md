@@ -93,7 +93,7 @@ No necesitamos experiencia previa con Ansible ni saber programar. Con esto basta
 * [🎭 7. Roles, Templates y Galaxy](./107.Roles.md) — Roles reutilizables y Ansible Galaxy · [vídeo](https://youtu.be/5tH-uroFfW8)
 * [🔐 8. Seguridad y Credenciales](./108.Seguridad.md) — Ansible Vault, claves SSH y variables sensibles · [vídeo](https://youtu.be/G_pQJY8ssFQ)
 * [🔧 9. Errores y depuración](./109.Errores_depuracion.md) — block/rescue/always, failed_when y troubleshooting de playbooks
-* [🏗️ 10. Proyecto Final](./110.Proyecto_final.md) — Despliega una app real en tres servidores con balanceo Nginx, roles, Vault y firewall
+* [🏗️ 10. Proyecto Final](./110.Proyecto_final.md) — Despliega una app real en tres servidores con balanceo Nginx, Docker Compose, Vault y firewall
 
 ## El curso en vídeo
 
@@ -109,9 +109,8 @@ Cada capítulo de este curso corresponde a **un vídeo** de la [lista de reprodu
 | 6. Variables y control de flujo | [Variables, facts y control de flujo](https://youtu.be/VgIFJiAj0e4) |
 | 7. Roles, templates y Galaxy | [Roles y Ansible Galaxy](https://youtu.be/5tH-uroFfW8) |
 | 8. Seguridad y credenciales | [Ansible Vault](https://youtu.be/G_pQJY8ssFQ) |
-| 9 y 10 | En grabación — publicación semanal |
 
-> 🔔 El curso está en publicación activa: [suscríbete al canal](https://www.youtube.com/@Pabpereza?sub_confirmation=1) para recibir cada capítulo nuevo.
+> 🔔 [Suscríbete al canal](https://www.youtube.com/@Pabpereza?sub_confirmation=1) para no perderte los vídeos nuevos.
 
 ## Laboratorio de prácticas
 
@@ -121,7 +120,7 @@ Todo el curso se practica sobre [**ansible-laboratory**](https://github.com/pabp
 
 ### ¿Qué es Ansible y para qué sirve?
 
-Ansible es una plataforma open source de automatización IT. Sirve para gestionar la configuración de servidores, desplegar aplicaciones y orquestar tareas en muchas máquinas a la vez, describiendo el estado deseado en YAML y aplicándolo por SSH sin agentes. Se usa desde para un homelab de una máquina hasta para flotas de miles de servidores.
+Ansible es una plataforma open source de automatización IT. Sirve para gestionar la configuración de servidores, desplegar aplicaciones y orquestar tareas en muchas máquinas a la vez, describiendo el estado deseado en YAML y aplicándolo por SSH sin agentes. Se usa tanto para un homelab de una máquina como para flotas de miles de servidores.
 
 ### ¿Este curso de Ansible es gratis?
 
@@ -129,7 +128,7 @@ Sí, completamente. Todo el contenido escrito está en esta web, los vídeos en 
 
 ### ¿Cómo instalo Ansible en Linux, macOS o Windows?
 
-En Linux y macOS se instala con el gestor de paquetes o con `pipx install ansible`; en Windows no funciona como nodo de control de forma nativa, pero podemos usar WSL2 y instalarlo dentro exactamente igual que en Linux. La instalación paso a paso, con sus requisitos y la configuración inicial, está en el [capítulo 1](./101.Introduccion.mdx).
+En Linux y macOS se instala con el gestor de paquetes o con `pipx install --include-deps ansible`; en Windows no funciona como nodo de control de forma nativa, pero podemos usar WSL2 e instalarlo dentro exactamente igual que en Linux. La instalación paso a paso, con sus requisitos y la configuración inicial, está en el [capítulo 1](./101.Introduccion.mdx).
 
 ### ¿Qué necesito saber antes de empezar?
 
@@ -141,7 +140,7 @@ Cubre el mismo terreno que los cursos introductorios de pago tipo "Ansible for t
 
 ### ¿Qué diferencia hay entre Ansible y Ansible Automation Platform?
 
-Ansible (el proyecto community, lo que se instala con `pipx install ansible`) es gratuito y open source, y es lo que usamos en este curso. **Ansible Automation Platform (AAP)** es el producto comercial de Red Hat que lo empaqueta con interfaz web, RBAC, ejecución centralizada y soporte de pago. Todo lo que aprendamos aquí aplica igualmente a AAP.
+Ansible (el proyecto community, lo que se instala con `pipx install --include-deps ansible`) es gratuito y open source, y es lo que usamos en este curso. **Ansible Automation Platform (AAP)** es el producto comercial de Red Hat que lo empaqueta con interfaz web, RBAC, ejecución centralizada y soporte de pago. Todo lo que aprendamos aquí aplica igualmente a AAP.
 
 ## Cursos relacionados
 

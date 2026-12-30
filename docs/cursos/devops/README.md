@@ -98,7 +98,7 @@ Después de este curso, o en paralelo:
 
 - AWS Certified DevOps Engineer
 - Azure DevOps Engineer Expert
-- Google Cloud Professional DevOps Engineer
+- Google Cloud Professional Cloud DevOps Engineer
 - Certified Kubernetes Administrator (CKA)
 
 ## Contribuir

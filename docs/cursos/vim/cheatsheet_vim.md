@@ -1,8 +1,20 @@
 ---
-title: "Cheatsheet Vim"
+title: Comandos de Vim - cheatsheet con atajos y modos
 tags: [vim, cheatsheet, referencia]
-keywords: [vim, cheatsheet, terminal, referencia]
-description: "Guía rápida de comandos y atajos esenciales de Vim para mejorar tu productividad en el editor."
+keywords:
+  - comandos vim
+  - cheatsheet vim
+  - atajos vim
+  - vim guardar y salir
+  - deshacer en vim
+  - buscar y reemplazar vim
+  - copiar y pegar en vim
+  - macros vim
+  - vim cheat sheet español
+  - modos de vim
+description: >-
+  Chuleta de comandos de Vim. Guardar y salir, deshacer, copiar y pegar,
+  buscar y reemplazar, ventanas, macros y objetos de texto, todo en tablas.
 image: 'https://pabpereza.dev/img/banner_vim.png'
 sidebar_label: "Cheatsheet Vim"
 ---
@@ -234,12 +246,14 @@ sidebar_label: "Cheatsheet Vim"
 | `t` | tag HTML/XML |
 | `"` | texto entre comillas dobles |
 | `'` | texto entre comillas simples |
-| ``` | texto entre backticks |
+| `` ` `` | texto entre backticks |
 | `(` o `)` | texto entre paréntesis |
 | `[` o `]` | texto entre corchetes |
 | `{` o `}` | texto entre llaves |
 
 #### Modificadores
+Van entre el operador y el objeto (`d` + `i` + `w`):
+
 - `i` - inner (dentro de)
 - `a` - around (alrededor de, incluyendo)
 
@@ -249,7 +263,7 @@ sidebar_label: "Cheatsheet Vim"
 | `diw` | borrar palabra (inner word) |
 | `daw` | borrar palabra con espacios (around word) |
 | `ci"` | cambiar texto entre comillas |
-| `ya{` | copiar contenido entre llaves |
+| `ya{` | copiar contenido entre llaves (incluidas) |
 | `vi(` | seleccionar dentro de paréntesis |
 
 ## 🔢 Modificadores numéricos

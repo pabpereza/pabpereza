@@ -1,5 +1,5 @@
 ---
-title: 🕸️ Curso de Seguridad web gratuito - atacar y defender aplicaciones web en Python y Node.js
+title: 🕸️ Curso de Seguridad web gratuito en Python y Node.js
 description: >-
   Curso gratuito de seguridad web en español. Aprende a explotar y a corregir los
   fallos del OWASP Top 10 2025 con OWASP Juice Shop y VAmPI, con ejemplos de
@@ -26,7 +26,7 @@ tags:
   - pentesting
   - cursos
 sidebar_label: 🕸️ Seguridad web
-image: 'https://pabpereza.dev/img/banner_devsecops.png'
+image: 'https://pabpereza.dev/img/banner_seguridad-web.png'
 ---
 
 # Curso de Seguridad web

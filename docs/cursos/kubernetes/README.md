@@ -35,7 +35,7 @@ sidebar_label: ⚓️ Kubernetes
 
 ## 🚀 ¿Qué aprenderemos en este curso?
 
-Bienvenido, este curso esta diseñado para llevarnos desde cero hasta un nivel profesional. Teniendo en cuenta los principales supuestos:
+Bienvenido, este curso está diseñado para llevarnos desde cero hasta un nivel profesional. Teniendo en cuenta los principales supuestos:
 
 - **Principiantes absolutos** que nunca han trabajado con Kubernetes
 - **Desarrolladores** que quieren aprender orquestación de contenedores

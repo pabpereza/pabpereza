@@ -207,7 +207,7 @@ Características:
   - Compliance requirements
   - Multi-region deployments
   - Advanced security
-  - Standardización estricta
+  - Estandarización estricta
 ```
 
 

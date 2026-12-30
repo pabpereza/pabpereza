@@ -6,9 +6,13 @@ description: >-
   grupo docker, listos para copiar.
 sidebar_label: Cheatsheet
 keywords: [docker, comandos docker, cheatsheet docker, docker tutorial, docker desde cero, docker para principiantes, docker avanzado, docker en producción, gestión de contenedores, gestión de imágenes, volúmenes docker, redes docker]
+image: 'https://pabpereza.dev/img/banner_docker.png'
+tags:
+  - docker
+  - cheatsheet
 ---
 
-Introducir usuario en el grupo docker
+Introducir usuario en el grupo docker (ojo, equivale a darle permisos de root en la máquina)
 ``` shell
 sudo usermod -a -G docker [nombre_usuario]
 ```
@@ -18,9 +22,9 @@ Refrescar grupo sin tener que reiniciar
 newgrp docker
 ```
  
-Buscar un contenedor para descargar
+Buscar una imagen para descargar
 ``` shell
-docker search [nombre_contenedor]
+docker search [nombre_imagen]
 ```
  
 Instalar una imagen
@@ -33,7 +37,7 @@ Listar imágenes instaladas
 docker images
 ```
 
-Ver imágenes ejecutándose
+Ver contenedores en ejecución
 ``` shell
 docker ps
 ```

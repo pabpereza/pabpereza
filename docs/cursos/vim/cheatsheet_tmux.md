@@ -1,9 +1,21 @@
 ---
-title: "Cheatsheet Tmux"
+title: Comandos de Tmux - cheatsheet con atajos y ejemplos
 tags: [tmux, cheatsheet, referencia, terminal]
-description: "Guía rápida de comandos y configuraciones esenciales de Tmux para mejorar tu productividad en terminal."
-keywords: [tmux, cheatsheet, terminal, productividad]
-image: 'https://pabpereza.dev/img/banner_tmux.png'
+description: >-
+  Chuleta de comandos de Tmux. Crear, desconectar y eliminar sesiones, moverse
+  entre ventanas y paneles, modo copia y un tmux.conf de ejemplo.
+keywords:
+  - comandos tmux
+  - cheatsheet tmux
+  - atajos tmux
+  - salir de tmux
+  - sesiones tmux
+  - paneles tmux
+  - tmux.conf ejemplo
+  - tmux copy mode
+  - tmux cheat sheet español
+  - tmux kill session
+image: 'https://pabpereza.dev/img/banner_vim.png'
 sidebar_label: "Cheatsheet Tmux"
 ---
 
@@ -95,6 +107,8 @@ sidebar_label: "Cheatsheet Tmux"
 ## 📋 Copy Mode (modo copia)
 
 ### Entrar y navegar
+Atajos con el modo vi activado (`setw -g mode-keys vi`, incluido en la configuración de más abajo):
+
 | Comando | Acción |
 |---------|--------|
 | `prefix + [` | Entrar copy mode |
@@ -114,8 +128,9 @@ sidebar_label: "Cheatsheet Tmux"
 |---------|--------|
 | `space` | Comenzar selección |
 | `enter` | Copiar selección |
-| `v` | Selección rectangular |
-| `y` | Copiar (sin salir) |
+| `Ctrl+v` | Selección rectangular |
+| `v` | Comenzar selección (con la configuración de más abajo) |
+| `y` | Copiar y salir (con la configuración de más abajo) |
 
 ### Pegar
 | Comando | Acción |
@@ -173,6 +188,7 @@ bind r source-file ~/.tmux.conf \; display "Config reloaded!"
 # Copy mode estilo vim
 setw -g mode-keys vi
 bind -T copy-mode-vi v send-keys -X begin-selection
+# En macOS, cambiar xclip por pbcopy
 bind -T copy-mode-vi y send-keys -X copy-pipe-and-cancel "xclip -selection clipboard"
 
 # Colores
@@ -217,9 +233,8 @@ bind-key -n 'C-l' if-shell "$is_vim" 'send-keys C-l'  'select-pane -R'
 ### Desarrollo web
 ```bash
 # Sesión para proyecto web
-tmux new-session -d -s web
-tmux rename-window -t web:0 'editor'
-tmux send-keys -t web:0 'nvim .' Enter
+tmux new-session -d -s web -n 'editor'
+tmux send-keys -t web:editor 'nvim .' Enter
 tmux new-window -t web -n 'server'
 tmux send-keys -t web:server 'npm run dev' Enter
 tmux new-window -t web -n 'git'
@@ -231,11 +246,11 @@ tmux attach -t web
 ```bash
 # Sesión para monitoreo
 tmux new-session -d -s monitor
-tmux split-window -h
-tmux split-window -v
-tmux send-keys -t monitor:0.0 'htop' Enter
-tmux send-keys -t monitor:0.1 'watch kubectl get pods' Enter
-tmux send-keys -t monitor:0.2 'tail -f /var/log/nginx/access.log' Enter
+tmux send-keys -t monitor 'htop' Enter
+tmux split-window -h -t monitor
+tmux send-keys -t monitor 'watch kubectl get pods' Enter
+tmux split-window -v -t monitor
+tmux send-keys -t monitor 'tail -f /var/log/nginx/access.log' Enter
 tmux attach -t monitor
 ```
 
@@ -270,30 +285,30 @@ tmux new-session -d -s proyecto \; \
   select-pane -L \; \
   send-keys 'nvim .' Enter
 
-# Backup de sesión
+# Guardar en un fichero el contenido visible del panel
 tmux capture-pane -p > session_backup.txt
 
 # Listar todas las sesiones con detalles
-tmux list-sessions -F "#{session_name}: #{session_windows} windows (created #{session_created_string}) [#{session_width}x#{session_height}]"
+tmux list-sessions -F "#{session_name}: #{session_windows} windows (created #{t:session_created}) [#{window_width}x#{window_height}]"
 ```
 
 ## 🐛 Troubleshooting
 
 ### Problemas comunes
 - **Colors no funcionan**: Revisar `$TERM` variable
-- **Copy/paste no funciona**: Instalar `xclip` o `pbcopy`
+- **Copy/paste no funciona**: Instalar `xclip` en Linux (en macOS, `pbcopy` ya viene incluido)
 - **Prefix no responde**: Verificar conflictos con otros shortcuts
 - **Mouse no funciona**: Añadir `set -g mouse on` a config
 
 ### Reset completo
 ```bash
-# Matar todas las sesiones
-tmux kill-server
-
-# Recargar config
+# Recargar config sin cerrar nada
 tmux source-file ~/.tmux.conf
+
+# Matar todas las sesiones (al volver a abrir tmux se lee la config de nuevo)
+tmux kill-server
 ```
 
 ---
 
-**💡 Pro tip**: Creemos aliases para nuestras sesiones más comunes. Por ejemplo: `alias dev='tmux new-session -d -s development || tmux attach -t development'`
+**💡 Pro tip**: Creemos aliases para nuestras sesiones más comunes. Por ejemplo: `alias dev='tmux new-session -A -s development'`

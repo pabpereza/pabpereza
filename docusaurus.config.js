@@ -383,6 +383,27 @@ const config = {
             from: '/docs/cursos/ansible/ansible_cicd_jenkins_github_actions',
             to: '/docs/cursos/ansible',
           },
+          // URLs de DevOps anteriores a los slugs; Google aun las muestra (404 hasta 2026-12-30)
+          {
+            from: '/docs/cursos/devops/Introduccion',
+            to: '/docs/cursos/devops/que_es_devops_cultura_pilares_cams_y_metricas_dora',
+          },
+          {
+            from: '/docs/cursos/devops/Git_avanzado',
+            to: '/docs/cursos/devops/git_avanzado_para_devops_gitflow_conventional_commits_y_releases',
+          },
+          {
+            from: '/docs/cursos/devops/Metodologias',
+            to: '/docs/cursos/devops/metodologias_agiles_y_devops_scrum_y_kanban_en_el_flujo_de_entrega',
+          },
+          {
+            from: '/docs/cursos/devops/Gestion_configuraciones',
+            to: '/docs/cursos/devops/gestion_de_configuraciones_ansible_idempotencia_y_control_del_drift',
+          },
+          {
+            from: '/docs/cursos/devops/Deployment_strategies',
+            to: '/docs/cursos/devops/estrategias_de_despliegue_rolling_blue_green_canary_y_ab_testing',
+          },
           // Comunidad Sudoers by pabpereza; si cambia la invitacion, solo se toca aqui
           {
             from: '/discord',

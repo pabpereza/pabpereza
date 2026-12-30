@@ -1,6 +1,8 @@
 ---
-title: "⚡️ Vim + Tmux"
-description: "Curso completo de Vim y Tmux para maximizar tu productividad en terminal. Aprende desde lo básico hasta técnicas avanzadas."
+title: ⚡️ Curso de Vim y Tmux desde cero - gratis y en español
+description: >-
+  Curso gratuito de Vim y Tmux en español. Modos y movimientos, paneles y
+  sesiones, AstroNvim como IDE, Vim en VS Code y dos cheatsheets de comandos.
 image: 'https://pabpereza.dev/img/banner_vim.png'
 tags:
   - vim
@@ -21,13 +23,12 @@ keywords:
   - astronvim nvim
   - vim para devops
   - vim para desarrolladores
+sidebar_label: ⚡️ Vim + Tmux
 ---
 
 # Curso Vim + Tmux: Productividad Terminal Extrema
 
 **¡Dominemos el terminal como un ninja! Aprendamos a trabajar a la velocidad del pensamiento con Vim y Tmux**
-
-TODO: Banner de curso
 
 Bienvenidos al curso más completo de Vim y Tmux en español. Este curso está diseñado para transformarnos de usuarios de terminal básicos a verdaderos maestros de la productividad en línea de comandos.
 
@@ -38,8 +39,6 @@ Bienvenidos al curso más completo de Vim y Tmux en español. Este curso está d
 - **Productividad**: Gestionemos múltiples proyectos, sesiones y ventanas como profesionales
 - **Versatilidad**: Funciona en cualquier servidor, contenedor o sistema remoto
 - **Universal**: Vim está disponible en prácticamente cualquier sistema Unix/Linux
-
-Todo el curso estará disponible en vídeo en esta [LISTA DE YOUTUBE](https://youtube.com/playlist?list=PLQhxXeq1oc2k-vim-course).
 
 **⭐ Apoya mi contenido [siguiéndome en YouTube](https://www.youtube.com/@Pabpereza) y [GitHub](https://github.com/pabpereza/pabpereza), dando likes en los vídeos y una estrella a este repositorio.**
 
@@ -76,7 +75,6 @@ Al finalizar este curso seremos capaces de:
 
 - [Cheatsheet Vim](cheatsheet_vim.md)
 - [Cheatsheet Tmux](cheatsheet_tmux.md)
-TODO: Repositorio personal dotfiles
 
 
 ## 🤝 Contribuir

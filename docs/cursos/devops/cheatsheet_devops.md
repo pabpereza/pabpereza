@@ -96,6 +96,16 @@ provider "aws" {
   region = var.aws_region
 }
 
+data "aws_ami" "ubuntu" {
+  most_recent = true
+  owners      = ["099720109477"] # Canonical
+
+  filter {
+    name   = "name"
+    values = ["ubuntu/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-server-*"]
+  }
+}
+
 resource "aws_instance" "web" {
   ami           = data.aws_ami.ubuntu.id
   instance_type = var.instance_type
@@ -111,6 +121,16 @@ variable "aws_region" {
   description = "AWS region"
   type        = string
   default     = "us-west-2"
+}
+
+variable "instance_type" {
+  type    = string
+  default = "t3.micro"
+}
+
+variable "environment" {
+  type    = string
+  default = "dev"
 }
 
 # outputs.tf
@@ -203,10 +223,10 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: '18'
+          node-version: '24'
       - run: npm ci
       - run: npm test
       - run: npm run lint
@@ -215,14 +235,18 @@ jobs:
     needs: test
     runs-on: ubuntu-latest
     if: github.ref == 'refs/heads/main'
+    env:
+      IMAGE: ${{ secrets.DOCKER_USERNAME }}/myapp:${{ github.sha }}
+      DOCKER_USERNAME: ${{ secrets.DOCKER_USERNAME }}
+      DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - name: Build Docker image
-        run: docker build -t myapp:${{ github.sha }} .
+        run: docker build -t "$IMAGE" .
       - name: Push to registry
         run: |
-          echo ${{ secrets.DOCKER_PASSWORD }} | docker login -u ${{ secrets.DOCKER_USERNAME }} --password-stdin
-          docker push myapp:${{ github.sha }}
+          echo "$DOCKER_PASSWORD" | docker login -u "$DOCKER_USERNAME" --password-stdin
+          docker push "$IMAGE"
   
   deploy:
     needs: build
@@ -231,8 +255,8 @@ jobs:
     steps:
       - name: Deploy to production
         run: |
-          ssh user@server "docker pull myapp:${{ github.sha }}"
-          ssh user@server "docker-compose up -d"
+          ssh user@server "docker pull ${{ secrets.DOCKER_USERNAME }}/myapp:${{ github.sha }}"
+          ssh user@server "docker compose up -d"
 ```
 
 ### GitLab CI
@@ -248,7 +272,7 @@ variables:
 
 test:
   stage: test
-  image: node:18
+  image: node:24
   script:
     - npm ci
     - npm test
@@ -261,10 +285,11 @@ build:
   services:
     - docker:dind
   script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
     - docker build -t $DOCKER_IMAGE .
     - docker push $DOCKER_IMAGE
-  only:
-    - main
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
 
 deploy:
   stage: deploy
@@ -272,12 +297,12 @@ deploy:
   script:
     - apk add --no-cache openssh
     - ssh user@server "docker pull $DOCKER_IMAGE"
-    - ssh user@server "docker-compose up -d"
+    - ssh user@server "docker compose up -d"
   environment:
     name: production
     url: https://myapp.com
-  only:
-    - main
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
 ```
 
 ### Jenkins Pipeline
@@ -287,7 +312,7 @@ pipeline {
     agent any
     
     environment {
-        DOCKER_IMAGE = "myapp:${BUILD_NUMBER}"
+        DOCKER_IMAGE = "registry.example.com/myapp:${BUILD_NUMBER}"
     }
     
     stages {
@@ -336,7 +361,7 @@ pipeline {
 ### Prometheus Queries
 ```promql
 # CPU usage
-rate(cpu_usage_seconds_total[5m])
+1 - avg by (instance) (rate(node_cpu_seconds_total{mode="idle"}[5m]))
 
 # Memory usage
 (node_memory_MemTotal_bytes - node_memory_MemAvailable_bytes) / node_memory_MemTotal_bytes
@@ -345,7 +370,7 @@ rate(cpu_usage_seconds_total[5m])
 rate(http_requests_total[5m])
 
 # Error rate
-rate(http_requests_total{status=~"5.."}[5m]) / rate(http_requests_total[5m])
+sum(rate(http_requests_total{status=~"5.."}[5m])) / sum(rate(http_requests_total[5m]))
 
 # 95th percentile latency
 histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m]))
@@ -359,7 +384,7 @@ histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m]))
     "panels": [
       {
         "title": "Request Rate",
-        "type": "graph",
+        "type": "timeseries",
         "targets": [
           {
             "expr": "rate(http_requests_total[5m])",
@@ -384,7 +409,7 @@ input {
 filter {
   if [fields][logtype] == "nginx" {
     grok {
-      match => { "message" => "%{NGINXACCESS}" }
+      match => { "message" => "%{COMBINEDAPACHELOG}" }
     }
     date {
       match => [ "timestamp", "dd/MMM/yyyy:HH:mm:ss Z" ]
@@ -440,11 +465,11 @@ journalctl -u service_name -f
 
 # Errors
 - Error rate percentage
-- Query: rate(http_requests_total{status=~"5.."}[5m]) / rate(http_requests_total[5m])
+- Query: sum(rate(http_requests_total{status=~"5.."}[5m])) / sum(rate(http_requests_total[5m]))
 
 # Saturation
 - CPU, memory, disk usage
-- Query: (1 - rate(cpu_idle_time[5m])) * 100
+- Query: (1 - avg by (instance) (rate(node_cpu_seconds_total{mode="idle"}[5m]))) * 100
 ```
 
 ## 📈 DORA Metrics
@@ -454,25 +479,25 @@ journalctl -u service_name -f
 # Git commits to main
 git log --oneline --since="1 month ago" main | wc -l
 
-# Deployments per day
+# Despliegues recientes (los eventos solo se guardan 1 h por defecto)
 kubectl get events --field-selector reason=ScalingReplicaSet
 ```
 
 ### Lead Time for Changes
 ```bash
-# Time from commit to deployment
+# Fecha de cada commit: hay que restarla a la de su despliegue
 git log --pretty=format:"%h %cd" --date=iso main | head -10
 ```
 
 ### Mean Time to Recovery (MTTR)
 ```promql
-# Prometheus query for MTTR
+# Servicio caído: el MTTR es lo que dura esta condición, de media, por incidente
 avg_over_time(up[5m]) < 0.5
 ```
 
 ### Change Failure Rate
 ```bash
-# Failed deployments ratio
+# Fallos recientes de pods: hay que cruzarlos con el total de despliegues
 kubectl get events --field-selector reason=Failed
 ```
 

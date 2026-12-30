@@ -261,13 +261,13 @@ Es donde instalamos y ejecutamos Ansible. Puede ser:
 
 **Requisitos:**
 - Sistema operativo: Linux, macOS, WSL (no Windows nativo)
-- Python 3.8+
-- Ansible instalado (`pip install ansible`)
+- Python 3.12+ (la última versión, ansible-core 2.22, pide 3.13+)
+- Ansible instalado (`pipx install --include-deps ansible`)
 
 #### 2. **Managed Nodes (nodos gestionados)**
 Los sistemas que automatizamos. **No necesitan Ansible instalado**, solo:
-- **Linux/Unix**: SSH habilitado + Python 2.7 o 3.5+
-- **Windows**: WinRM habilitado + PowerShell 3.0+
+- **Linux/Unix**: SSH habilitado + Python 3.9+
+- **Windows**: WinRM habilitado + PowerShell 5.1+
 - **Dispositivos de red**: API REST o SSH
 
 #### 3. **Inventario (Inventory)**
@@ -350,7 +350,7 @@ Para seguir el curso necesitaremos:
 
 1. **Un sistema de control (nuestro PC)**
    - Linux, macOS o Windows con WSL
-   - Python 3.8+ instalado
+   - Python 3.12+ instalado
    - Editor de texto (VS Code recomendado con extensión YAML)
 
 2. **Nodos de práctica** (al menos uno):
@@ -365,7 +365,7 @@ Para seguir el curso necesitaremos:
 
    **Opción C: VPS en la nube**
    - AWS EC2 free tier
-   - DigitalOcean Droplet ($5/mes)
+   - DigitalOcean Droplet (desde $4/mes)
    - Linode, Vultr, etc.
 
 3. **Configuración SSH**
@@ -378,7 +378,7 @@ Antes de empezar, verificamos que tenemos todo listo:
 
 ```bash
 # ¿Tienes Python 3?
-python3 --version  # Debe ser 3.8 o superior
+python3 --version  # Debe ser 3.12 o superior
 
 # ¿Tienes SSH?
 ssh -V  # OpenSSH debe estar instalado
@@ -433,10 +433,6 @@ Todos ellos acompañados de una parte práctica, como debe ser.
 
 
 ## Fundamentos y arquitectura de Ansible 🏗️
-
-:::info Video pendiente de grabación
-Suscríbete al canal de YouTube para recibir la notificación.
-:::
 
 ### ¿qué es ansible? iac y evolución
 
@@ -666,7 +662,7 @@ ansible all -i hosts.ini -m ping
 
 #### 📝 Resumen
 *   **Control Node:** Donde ejecutas los comandos. Solo Linux/Unix (o WSL).
-*   **Managed Node:** Donde se aplican los cambios. Cualquier sistema con SSH/WinRM y Python.
+*   **Managed Node:** Donde se aplican los cambios. Cualquier sistema con SSH y Python, o Windows con WinRM y PowerShell.
 *   La relación es 1 a N: Un nodo de control puede gestionar miles de nodos gestionados.
 
 
@@ -683,13 +679,18 @@ Preparamos nuestro entorno de trabajo para empezar a automatizar.
 ##### 1. En el nodo de control (nuestro ordenador)
 Es donde instalamos Ansible.
 *   **Sistema Operativo:** Linux, macOS, o WSL (Windows Subsystem for Linux). **No** soporta Windows nativo.
-*   **Python:** Versión 3.8 o superior recomendada.
+*   **Python:** Versión 3.12 o superior (3.13 para ansible-core 2.22, la última).
 
 ##### 2. En los nodos gestionados (nuestros servidores)
 Son las máquinas que vamos a controlar.
-*   **Python:** Necesitan tener Python instalado (versión 2.7+ o 3.5+).
+*   **Python:** Necesitan tener Python instalado (versión 3.9 o superior).
 *   **SSH:** Acceso vía SSH y credenciales válidas.
 
+Lo comprobamos en ambos lados:
+
+```bash
+python3 --version
+```
 
 Si vemos un número, ¡estamos listos para repostar e instalar el Ferrari!
 
@@ -727,11 +728,13 @@ import TabItem from '@theme/TabItem';
   </TabItem>
   <TabItem value="rhel" label="RHEL/CentOS/Fedora">
 
-    En la familia Red Hat, Ansible se encuentra en el repositorio EPEL (Extra Packages for Enterprise Linux).
+    En Fedora, Ansible está en los repositorios oficiales. En el resto de la familia Red Hat se encuentra en el repositorio EPEL (Extra Packages for Enterprise Linux).
 
     ```bash
-    # 1. Instalar el repositorio EPEL
+    # 1. Instalar el repositorio EPEL (CentOS Stream, Rocky, Alma; en Fedora no hace falta)
     sudo dnf install epel-release
+    # En RHEL el paquete se instala desde su URL:
+    # sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-$(rpm -E %rhel).noarch.rpm
 
     # 2. Instalar Ansible
     sudo dnf install ansible
@@ -748,20 +751,20 @@ import TabItem from '@theme/TabItem';
     ```
 
   </TabItem>
-  <TabItem value="pip" label="Python (Pip)">
+  <TabItem value="pip" label="Python (pipx)">
 
     Esta es una opción universal si tenemos Python instalado. Es útil para entornos virtuales o si nuestra distro no tiene paquetes actualizados.
 
     ```bash
-    # 1. Asegúrate de tener pip
-    python3 -m ensurepip --default-pip
+    # 1. Instalar pipx (en macOS: brew install pipx)
+    sudo apt install -y pipx
 
-    # 2. Instalar Ansible
-    python3 -m pip install --user ansible
+    # 2. Instalar Ansible en su propio entorno aislado
+    # (--include-deps es lo que expone ansible, ansible-playbook, ansible-vault...)
+    pipx install --include-deps ansible
 
-    # 3. Añadir al PATH (si no lo está)
-    # Añade esto a tu .bashrc o .zshrc si ansible no se encuentra
-    export PATH=$PATH:$HOME/.local/bin
+    # 3. Añadir ~/.local/bin al PATH (si no lo está)
+    pipx ensurepath
     ```
 
   </TabItem>
@@ -777,11 +780,11 @@ ansible --version
 
 Deberíamos ver una salida similar a esta:
 ```text
-ansible [core 2.14.x]
+ansible [core 2.22.x]
   config file = /etc/ansible/ansible.cfg
   configured module search path = ...
   ansible python module location = ...
-  python version = 3.10.x
+  python version = 3.13.x
 ```
 
 ¡Listo! Ya tenemos el poder de la automatización en nuestras manos.
@@ -812,7 +815,7 @@ Ejecutamos el script para montar el laboratorio y seguimos los pasos del menú i
 
 Para este curso, recomendamos usar la opción **Local**, esta requiere tener Docker instalado. Nos dará a elegir el número de targets (o servidores); recomendamos 3 para el curso.
 
-Además, si no queremos usar nuestro host como nodo de control, el script nos da la opción de montar un contenedor extra que hará de nodo de control y lenvanta una instalacia de VS Code Server para que podamos editar nuestros playbooks desde el navegador y no manchemos nuestro entorno local.
+Además, si no queremos usar nuestro host como nodo de control, el script nos da la opción de montar un contenedor extra que hará de nodo de control y levanta una instancia de VS Code Server para que podamos editar nuestros playbooks desde el navegador y no manchemos nuestro entorno local.
 
 
 ### 2. Archivo ansible.cfg
@@ -891,7 +894,9 @@ target3 ansible_port=55002 ansible_host=localhost
 [all:vars]
 # Conectamos a localhost y cada host usa un puerto distinto redirigido al contenedor
 ansible_user=ansible
-ansible_ssh_pass=ansible # Contraseña por defecto del laboratorio, en producción usarías claves SSH o Ansible Vault para esto, lo veremos más adelante.
+# Contraseña por defecto del laboratorio, en producción usarías claves SSH o Ansible Vault para esto, lo veremos más adelante.
+# (el comentario va en su propia línea: al final de un valor, Ansible lo tomaría como parte de la contraseña)
+ansible_ssh_pass=ansible
 ```
 
 
